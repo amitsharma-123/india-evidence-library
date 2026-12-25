@@ -12,23 +12,16 @@
         "UIDAI · Enrolment & Update",
         "Supreme Court of India · Courts",
         "NIC · Directory",
-        "TRAI · Technology",
         "NIC · Directory · KA",
         "NIC · Directory · KL",
-        "NIC · Directory · LA",
-        "TRAI",
-        "Lok Sabha",
-        "PIB",
-        "Gazette of India",
-        "Delhi Gazette",
-        "MoSPI",
-        "Supreme Court of India"
+        "NIC · Directory · LA"
       ],
       "failed": [
         "PIB · Press release",
         "Delhi Police · Gazette",
         "India Code · Law",
         "Parliament of India · Parliament",
+        "TRAI · Technology",
         "DoPT · Government notices"
       ]
     }
@@ -114,9 +107,9 @@
     {
       "name": "TRAI · Technology",
       "url": "https://www.trai.gov.in/",
-      "seen": 5,
+      "seen": 0,
       "ok": "2026-12-26",
-      "error": ""
+      "error": "Source unavailable"
     },
     {
       "name": "DoPT · Government notices",
