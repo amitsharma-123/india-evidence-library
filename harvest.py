@@ -1,5 +1,5 @@
 """Public Aadhaar Library catalogue job. Python 3.11+, no external dependencies."""
-import argparse, concurrent.futures, csv, datetime as dt, gzip, hashlib, html, http.client
+import argparse, concurrent.futures, datetime as dt, gzip, hashlib, html, http.client
 import io, ipaddress, json, os, re, socket, ssl, threading, time, urllib.robotparser
 from collections import Counter, defaultdict
 from html.parser import HTMLParser
@@ -36,7 +36,7 @@ def resolve(src,u):
     try:
         u=urljoin(src,html.unescape(u).strip()).split('#')[0]
         same=domain(src)==domain(u)
-        if not same and (domain(src),domain(u)) not in {('uidai.gov.in','backend.uidai.gov.in'),('sci.gov.in','api.sci.gov.in'),('dopt.gov.in','documents.doptcirculars.nic.in')}: return ''
+        if not same and (domain(src),domain(u)) not in {('uidai.gov.in','backend.uidai.gov.in'),('sci.gov.in','api.sci.gov.in'),('dopt.gov.in','documents.doptcirculars.nic.in'),('doptcirculars.nic.in','documents.doptcirculars.nic.in')}: return ''
         if u.startswith('http://'):u='https://'+u[7:]
         return u if permitted(u) and u!=src else ''
     except (ValueError,TypeError):return ''
@@ -87,13 +87,16 @@ def rules(url,timeout):
     h=host(url)
     if h in robots:return robots[h]
     u='https://'+h+'/robots.txt'
-    for _ in range(4):
+    for _ in range(6):
         code,info,raw=request(u,timeout,512000)
         if code in (301,302,303,307,308):
             u=resolve(u,info)
-            if not u:raise Skip('robots unavailable')
+            if not u:raise Skip('robots redirect outside scope')
             continue
-        if code not in (200,404,410):raise Skip('robots unavailable')
+        # RFC 9309 section 2.3.1.3. A missing robots file does not mean
+        # a missing page. Explicit disallows, rate limits and server errors still stop access.
+        if 400<=code<500 and code not in (401,407,429,451):raw=''
+        elif code!=200:raise Skip('robots HTTP '+str(code))
         if code==200 and re.search(r'<(?:html|!doctype)\b',raw,re.I):
             if re.search('CAPTCHA|access denied|blocked|verify you',raw,re.I):raise Skip('access restricted')
             raw=''
@@ -101,9 +104,9 @@ def rules(url,timeout):
         rp.parse(raw.splitlines())
         robots[h]=rp
         return rp
-    raise Skip('robots unavailable')
+    raise Skip('robots redirect limit')
 def load(url,special=False):
-    timeout=14 if special else 6
+    timeout=19 if special else 11
     for _ in range(5):
         if not permitted(url):raise Skip('outside scope')
         h=host(url)
@@ -172,11 +175,11 @@ def scan_home(h):
 # counts as a working feed. A readable feed can legitimately return zero matches.
 FEEDS=[
  ('PIB','Press release','pib',['https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1','https://www.pib.gov.in/AllReleasem.aspx?lang=1&reg=1','https://www.pib.gov.in/AllRelease.aspx?lang=1&reg=46']),
- ('Delhi Police','Gazette','police',['https://www.delhipolice.gov.in/Gazette','https://delhipolice.gov.in/Gazette','https://delhipolice.mha.gov.in/Gazette']),
+ ('Delhi Police','Gazette','police',['https://www.delhipolice.gov.in/Gazette','https://delhipolice.gov.in/Gazette','https://kpkb.delhipolice.gov.in/Gazette','https://delhipolice.mha.gov.in/Gazette']),
  ('India Code','Act','law',['https://www.indiacode.nic.in/handle/123456789/2160','https://www.indiacode.nic.in/indiacode/handle/123456789/2160','https://www.indiacode.nic.in/indiacode/bitstream/123456789/2160/1/engaadhaar.pdf']),
  ('Parliament of India','Parliament','parl',['https://elibrary.sansad.in/server/api/discover/search/objects?query=Aadhaar&size=40&sort=dc.date.issued,desc','https://elibrary.sansad.in/search?query=Aadhaar','https://elibrary.sansad.in/items/551dc9cc-9c6f-48ea-ae94-b17a4afdf8e2/full','https://sansad.in/getFile/annex/270/AU1159_ZCJRbI.pdf?source=pqars']),
  ('TRAI','Technology','trai',['https://trai.gov.in/notifications/press-release/?page=0','https://www.trai.gov.in/notifications/press-release','https://www.trai.gov.in/']),
- ('DoPT','Government notices','dopt',['https://dopt.gov.in/archives?page=orders-and-notices','https://dopt.gov.in/documents/orders-and-notices','https://dopt.gov.in/','https://dopt.gov.in/sites/default/files/AEBAS.pdf']),
+ ('DoPT','Government notices','dopt',['https://dopt.gov.in/archives?page=orders-and-notices','https://dopt.gov.in/documents/orders-and-notices','https://dopt.gov.in/','https://doptcirculars.nic.in/CircularSearch.aspx','https://documents.doptcirculars.nic.in/D2/D02est/11013-9-2014-Estt-A-3.pdf']),
  ('Supreme Court of India','Courts','court',['https://www.sci.gov.in/']),
  *[('UIDAI',cat,'uid',['https://uidai.gov.in/en/'+path]) for cat,path in [('Official Memorandum','official-memorandums'),('Circular','circulars'),('Gazette','gazetted-notifications'),('Authentication','authentication-documents'),('Enrolment & Update','enrolment-documents'),('Press release','press-releases')]]]
 def date(s):
@@ -217,6 +220,11 @@ def listing(kind,url,raw):
         p=Page(raw);body=' '.join(p.words)
         if kind=='uid':
             for i,line in enumerate(p.words):
+                if 'press-releases' in url and date(line):
+                    for caption in p.words[max(i-7,0):i][::-1]:
+                        caption=re.sub(r'\s*\|?\s*English$','',caption,flags=re.I)
+                        if len(caption)>24 and not re.search('language document|explore official|press releases|download|file size',caption,re.I):
+                            add(caption,url,date(line));break
                 if 'uploaded on' not in line.lower():continue
                 d=date(' '.join(p.words[i:i+3]))
                 for t in p.words[max(i-13,0):i+1][::-1]:
@@ -247,8 +255,15 @@ def listing(kind,url,raw):
             seen=max(seen,body.count('Published Date'))
             for t in p.words:
                 if relevant(t):add(t,url)
+        if kind=='dopt' and not seen:
+            for i,t in enumerate(p.words):
+                if re.search(r'\b(?:AEBAS|Aadhaar|Aadhar)\b',t,re.I) and len(t)>24:
+                    add(t,url)
         if kind=='pib' and re.search('Displaying 0 Press Releases',body,re.I):return 'listing',0,[]
-    if not seen:raise Skip('no readable entries')
+    if not seen:
+        if not raw.strip():raise Skip('empty response')
+        if '<app-root' in raw or 'id="root"' in raw:raise Skip('requires JavaScript')
+        raise Skip('no readable entries')
     return mode,seen,list(dict.fromkeys(items))[:100]
 def check_feed(f):
     org,cat,kind,urls=f;attempts=[];best=None
@@ -258,7 +273,7 @@ def check_feed(f):
             mode,count,rows=listing(kind,dest,raw)
             attempts.append({'url':u,'status':mode})
             best=(dest,mode,count,rows)
-            if kind!='pib' or rows:break
+            if kind!='pib' or rows or u!=urls[0]:break
         except Exception as ex:attempts.append({'url':u,'status':reason(ex)})
     dest,mode,count,rows=best or (urls[0],'unavailable',0,[])
     return {'name':org+' · '+cat,'url':dest,'mode':mode,'seen':count,'matches':len(rows),'attempts':attempts,'error':'' if best else attempts[-1]['status']},rows
@@ -306,7 +321,7 @@ def build(old,homes,results,started):
     summary=dict(date=DAY,checked=ready,failed=failed,visited=len(sites),read=stats['read'],found=sum(bool(x[1]) for x in sites.values()),added=sum(x['first']==DAY for x in saved.values()))
     history=[summary]+[h for h in history if h['date']!=DAY and 'visited' in h][:89]
     print('Sources:',dict(stats),'New records:',added,'Sites checked:',len(sites), flush=True)
-    return dict(version=2,edition=DAY,started=started,finished=now(),sites=sites,stats=dict(stats),history=history,health=health,items=directory+sorted(saved.values(),key=lambda x:(x.get('first',''),x['id']),reverse=True))
+    return dict(parser=3,version=2,edition=DAY,started=started,finished=now(),sites=sites,stats=dict(stats),history=history,health=health,items=directory+sorted(saved.values(),key=lambda x:(x.get('first',''),x['id']),reverse=True))
 def refresh(old):
     start=now();hosts=source_list(old);homes={}
     print('Starting public content checks for',len(hosts),'listed sites',flush=True)
@@ -349,17 +364,30 @@ def tests():
     assert listing('law','https://www.indiacode.nic.in/','PDF')[0]=='reference'
     print('Safety, filtering and source parser tests passed')
 if __name__=='__main__':
-    a=argparse.ArgumentParser();a.add_argument('--test',action='store_true');a.add_argument('--build',action='store_true');a.add_argument('--feeds',action='store_true');args=a.parse_args()
+    a=argparse.ArgumentParser();a.add_argument('--test',action='store_true');a.add_argument('--build',action='store_true');a.add_argument('--feeds',action='store_true');a.add_argument('--retry',action='store_true');args=a.parse_args()
     tests()
     if not args.test:
         data=read()
-        if args.feeds and data.get('version')==2:
+        if (args.feeds or args.retry or (args.build and data.get('parser')!=3)) and data.get('version')==2:
             # Preserve the directory pass and retry just the named publications.
             prev=data
             with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:results=list(pool.map(check_feed,FEEDS))
-            data=build(prev,{h:(s[0],[],'') for h,s in prev['sites'].items()},results,prev['started'])
-            data['sites']=prev['sites'];data['history'][0]['found']=prev['history'][0]['found']
-            data['directoryFinished']=prev.get('directoryFinished',prev['finished'])
+            for x,_ in results:print(x['name'],x['mode'],x['seen'],'read.',[a['status'] for a in x['attempts']],flush=True)
+            homes={h:(s[0],[],'') for h,s in prev['sites'].items()}
+            retried=[]
+            if args.retry or (args.build and not prev.get('parser')):
+                retried=[h for h,s in prev['sites'].items() if s[0] in ('timeout','robots unavailable','unreachable')]
+                print('Retrying',len(retried),'incomplete requests')
+                with concurrent.futures.ThreadPoolExecutor(max_workers=44) as pool:
+                    tasks={pool.submit(scan_home,h):h for h in retried}
+                    for i,f in enumerate(concurrent.futures.as_completed(tasks),1):
+                        homes[tasks[f]]=f.result()
+                        if i%400==0:print(i,'rechecks complete',flush=True)
+            data=build(prev,homes,results,prev['started'])
+            for h,s in prev['sites'].items():
+                if h not in retried:data['sites'][h]=s
+            data['history'][0]['found']=sum(bool(s[1]) for s in data['sites'].values())
+            data['directoryFinished']=data['finished'] if retried else prev.get('directoryFinished',prev['finished'])
         elif not args.build or data.get('version')!=2:data=refresh(data)
         publish(data)
 
