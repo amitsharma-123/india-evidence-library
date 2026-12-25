@@ -1,8 +1,9 @@
 {
+ "parser": 3,
  "version": 2,
  "edition": "2026-12-26",
  "started": "2026-12-26T02:49:09+05:30",
- "finished": "2026-12-26T02:55:15+05:30",
+ "finished": "2026-12-26T03:08:02+05:30",
  "sites": {
   "1stbnirb.haryanapolice.gov.in": [
    "timeout",
@@ -20,9 +21,9 @@
    "2026-12-26"
   ],
   "aaagh.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "aaby.ap.gov.in": [
    "read",
@@ -105,7 +106,7 @@
    ""
   ],
   "abdm.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -120,7 +121,7 @@
    "2026-12-26"
   ],
   "acabcmis.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -130,7 +131,7 @@
    ""
   ],
   "acb.ap.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -140,7 +141,7 @@
    "2026-12-26"
   ],
   "acb.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -150,7 +151,7 @@
    ""
   ],
   "accr.ayush.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -200,7 +201,7 @@
    ""
   ],
   "advocategeneral.hp.gov.in": [
-   "unreachable",
+   "timeout",
    0,
    ""
   ],
@@ -290,12 +291,12 @@
    ""
   ],
   "agcensus.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "agmarknet.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -310,7 +311,7 @@
    ""
   ],
   "agri.andamannicobar.gov.in": [
-   "robots unavailable",
+   "robots redirect outside scope",
    0,
    ""
   ],
@@ -350,7 +351,7 @@
    ""
   ],
   "agriculture.hp.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -365,7 +366,7 @@
    ""
   ],
   "agriculture.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -405,7 +406,7 @@
    ""
   ],
   "agriinfra.dac.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -435,7 +436,7 @@
    ""
   ],
   "agriwelfare.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -495,7 +496,7 @@
    ""
   ],
   "ahmis.ayush.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -510,12 +511,12 @@
    ""
   ],
   "ahvety.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "ahvs.andamannicobar.gov.in": [
-   "robots unavailable",
+   "robots redirect outside scope",
    0,
    ""
   ],
@@ -525,7 +526,7 @@
    ""
   ],
   "aicte.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -570,7 +571,7 @@
    ""
   ],
   "airsuvidha.civilaviation.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -580,9 +581,9 @@
    "2026-12-26"
   ],
   "ait.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "ajmer.cantt.gov.in": [
    "unreachable",
@@ -640,9 +641,9 @@
    "2026-12-26"
   ],
   "amravaticitypolice.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "amravatidivision.gov.in": [
    "read",
@@ -655,7 +656,7 @@
    "2026-12-26"
   ],
   "amritkaal.nic.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -715,7 +716,7 @@
    ""
   ],
   "anacs.andamannicobar.gov.in": [
-   "robots unavailable",
+   "robots redirect outside scope",
    0,
    ""
   ],
@@ -755,12 +756,12 @@
    ""
   ],
   "anh.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "anifisheries.andamannicobar.gov.in": [
-   "robots unavailable",
+   "robots redirect outside scope",
    0,
    ""
   ],
@@ -805,7 +806,7 @@
    "2026-12-26"
   ],
   "anudan.ayush.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -845,7 +846,7 @@
    ""
   ],
   "apddcf.ap.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -885,14 +886,14 @@
    "2026-12-26"
   ],
   "apfr.agristack.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "apgenco.gov.in": [
-   "unreachable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "aphc.gov.in": [
    "read",
@@ -930,7 +931,7 @@
    ""
   ],
   "apmc.ap.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -970,7 +971,7 @@
    ""
   ],
   "aprdc.ap.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -980,9 +981,9 @@
    ""
   ],
   "apsac.ap.gov.in": [
-   "unreachable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "apsacs.ap.gov.in": [
    "timeout",
@@ -1000,12 +1001,12 @@
    ""
   ],
   "apsdma.ap.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
   "apseeds.ap.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -1025,7 +1026,7 @@
    ""
   ],
   "apsmfc.ap.gov.in": [
-   "unreachable",
+   "timeout",
    0,
    ""
   ],
@@ -1060,12 +1061,12 @@
    ""
   ],
   "apts.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
   "aptwgurukulam.ap.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -1080,7 +1081,7 @@
    "2026-12-26"
   ],
   "apwrims.ap.gov.in": [
-   "unreachable",
+   "no readable links",
    0,
    ""
   ],
@@ -1100,9 +1101,9 @@
    ""
   ],
   "archaeology.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "archaeology.haryana.gov.in": [
    "timeout",
@@ -1120,12 +1121,12 @@
    ""
   ],
   "ard.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "ard.goa.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -1190,9 +1191,9 @@
    "2026-12-26"
   ],
   "artandculture.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "artandculture.rajasthan.gov.in": [
    "timeout",
@@ -1285,9 +1286,9 @@
    "2026-12-26"
   ],
   "asbh.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "asbtc.assam.gov.in": [
    "timeout",
@@ -1310,7 +1311,7 @@
    ""
   ],
   "asfr.agristack.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -1380,9 +1381,9 @@
    ""
   ],
   "asrb.assam.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "asrb.gov.in": [
    "TLS unavailable",
@@ -1405,9 +1406,9 @@
    ""
   ],
   "assamaccord.assam.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "assamrifles.gov.in": [
    "timeout",
@@ -1430,7 +1431,7 @@
    ""
   ],
   "ati.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -1455,12 +1456,12 @@
    ""
   ],
   "aud.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "audit360.ux4g.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -1495,9 +1496,9 @@
    ""
   ],
   "autch.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "aviation.mp.gov.in": [
    "timeout",
@@ -1535,7 +1536,7 @@
    "2026-12-26"
   ],
   "ayurveda.hp.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -1545,9 +1546,9 @@
    "2026-12-26"
   ],
   "ayush.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "ayush.gov.in": [
    "no readable links",
@@ -1770,9 +1771,9 @@
    ""
   ],
   "bed.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "beedpolice.gov.in": [
    "read",
@@ -1780,9 +1781,9 @@
    "2026-12-26"
   ],
   "beeindia.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "belgaum.cantt.gov.in": [
    "unreachable",
@@ -1790,7 +1791,7 @@
    ""
   ],
   "beneficiary.nha.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -1810,7 +1811,7 @@
    ""
   ],
   "bgsys.bihar.gov.in": [
-   "robots unavailable",
+   "robots redirect outside scope",
    0,
    ""
   ],
@@ -1865,12 +1866,12 @@
    "2026-12-26"
   ],
   "bhopal.nic.in": [
-   "robots unavailable",
+   "robots HTTP 204",
    0,
    ""
   ],
   "bhopaldivisionmp.nic.in": [
-   "robots unavailable",
+   "robots HTTP 204",
    0,
    ""
   ],
@@ -1895,7 +1896,7 @@
    ""
   ],
   "bhuiyan.cg.nic.in": [
-   "robots unavailable",
+   "robots HTTP 401",
    0,
    ""
   ],
@@ -1930,7 +1931,7 @@
    ""
   ],
   "bie.ap.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -1985,9 +1986,9 @@
    "2026-12-26"
   ],
   "bjrmh.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "bla.neva.gov.in": [
    "read",
@@ -2000,9 +2001,9 @@
    ""
   ],
   "bmh.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "bmi.dbt.gov.in": [
    "TLS unavailable",
@@ -2035,9 +2036,9 @@
    ""
   ],
   "bocw.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "bocwscheme.bihar.gov.in": [
    "TLS unavailable",
@@ -2070,9 +2071,9 @@
    "2026-12-26"
   ],
   "bpdd.assam.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "bpk.py.gov.in": [
    "TLS unavailable",
@@ -2125,9 +2126,9 @@
    ""
   ],
   "bro.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "brvda.uk.gov.in": [
    "read",
@@ -2140,9 +2141,9 @@
    "2026-12-26"
   ],
   "bsah.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "bse.telangana.gov.in": [
    "timeout",
@@ -2215,9 +2216,9 @@
    "2026-12-26"
   ],
   "burari.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "bwsajala.karnataka.gov.in": [
    "timeout",
@@ -2245,7 +2246,7 @@
    "2026-12-26"
   ],
   "cacp.da.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -2285,7 +2286,7 @@
    ""
   ],
   "cara.wcd.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -2305,9 +2306,9 @@
    ""
   ],
   "cats.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "cawach.odisha.gov.in": [
    "timeout",
@@ -2325,14 +2326,14 @@
    ""
   ],
   "cbpacs.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "cbpgec.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "cbse.digitallocker.gov.in": [
    "read",
@@ -2340,7 +2341,7 @@
    "2026-12-26"
   ],
   "cbse.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -2575,7 +2576,7 @@
    ""
   ],
   "cfpp.nic.in": [
-   "robots unavailable",
+   "no readable links",
    0,
    ""
   ],
@@ -2605,7 +2606,7 @@
    "2026-12-26"
   ],
   "cgfr.agristack.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -2725,9 +2726,9 @@
    ""
   ],
   "chandigarhenvis.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "chandigarhforest.gov.in": [
    "timeout",
@@ -2735,7 +2736,7 @@
    ""
   ],
   "chandigarhpolice.gov.in": [
-   "robots unavailable",
+   "robots redirect outside scope",
    0,
    ""
   ],
@@ -2830,9 +2831,9 @@
    ""
   ],
   "chemicals.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "chemindia.chemicals.gov.in": [
    "read",
@@ -2860,9 +2861,9 @@
    "2026-12-26"
   ],
   "chitfund.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "chittoorpolice.ap.gov.in": [
    "unreachable",
@@ -2910,9 +2911,9 @@
    "2026-12-26"
   ],
   "ciflabour.assam.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "cifnet.gov.in": [
    "TLS unavailable",
@@ -2920,7 +2921,7 @@
    ""
   ],
   "cipranchi.nic.in": [
-   "robots unavailable",
+   "HTTP 400",
    0,
    ""
   ],
@@ -2930,7 +2931,7 @@
    ""
   ],
   "citizen.goapolice.gov.in": [
-   "robots unavailable",
+   "robots redirect outside scope",
    0,
    ""
   ],
@@ -2940,7 +2941,7 @@
    ""
   ],
   "citizenportal.hppolice.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -2980,9 +2981,9 @@
    ""
   ],
   "clinicalestablishments.mohfw.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "clinicalestablishments.telangana.gov.in": [
    "timeout",
@@ -3050,7 +3051,7 @@
    ""
   ],
   "cmkamal.up.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -3070,9 +3071,9 @@
    ""
   ],
   "cnbc.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "coal.nic.in": [
    "unreachable",
@@ -3085,7 +3086,7 @@
    "2026-12-26"
   ],
   "coconutboard.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -3120,9 +3121,9 @@
    ""
   ],
   "colart.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "collectorbhavnagar.gujarat.gov.in": [
    "timeout",
@@ -3220,7 +3221,7 @@
    ""
   ],
   "commerce.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -3250,9 +3251,9 @@
    ""
   ],
   "comtransport.assam.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "conference.mha.gov.in": [
    "no readable links",
@@ -3290,9 +3291,9 @@
    ""
   ],
   "consumerhelpline.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "controllerofrationing-mumbai.gov.in": [
    "read",
@@ -3315,7 +3316,7 @@
    ""
   ],
   "coop.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -3395,7 +3396,7 @@
    ""
   ],
   "cotton.dac.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -3580,7 +3581,7 @@
    ""
   ],
   "crs.gov.in": [
-   "timeout",
+   "robots redirect outside scope",
    0,
    ""
   ],
@@ -3680,14 +3681,14 @@
    ""
   ],
   "culturalaffairs.assam.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "culture.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "culture.odisha.gov.in": [
    "timeout",
@@ -3740,7 +3741,7 @@
    ""
   ],
   "daa.goa.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -3760,14 +3761,14 @@
    ""
   ],
   "dahd.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "dahd.maharashtra.gov.in": [
-   "unreachable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "dairy.maharashtra.gov.in": [
    "read",
@@ -3790,9 +3791,9 @@
    ""
   ],
   "damb.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "dampsodisha.nic.in": [
    "timeout",
@@ -3815,7 +3816,7 @@
    ""
   ],
   "darpg.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -3840,7 +3841,7 @@
    "2026-12-26"
   ],
   "data.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -3850,9 +3851,9 @@
    ""
   ],
   "dbnn.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "dbrait.andaman.gov.in": [
    "unreachable",
@@ -3880,7 +3881,7 @@
    "2026-12-26"
   ],
   "dbtdacfw.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -3915,7 +3916,7 @@
    "2026-12-26"
   ],
   "dca.goa.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -3925,14 +3926,14 @@
    ""
   ],
   "dcbh.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "dccws.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "dciindia.gov.in": [
    "TLS unavailable",
@@ -3940,14 +3941,14 @@
    ""
   ],
   "dcma.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "dcpcr.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "dcrti.tshc.gov.in": [
    "unreachable",
@@ -3955,19 +3956,19 @@
    ""
   ],
   "dcsk.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "dct.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "dcw.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "dda.gov.in": [
    "TLS unavailable",
@@ -3985,19 +3986,19 @@
    "2026-12-26"
   ],
   "ddg.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "ddm.andamannicobar.gov.in": [
-   "robots unavailable",
+   "robots redirect outside scope",
    0,
    ""
   ],
   "ddma.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "ddpdoo.gov.in": [
    "unreachable",
@@ -4015,19 +4016,19 @@
    "2026-12-26"
   ],
   "ddrs.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "ddtg.hp.gov.in": [
-   "unreachable",
+   "timeout",
    0,
    ""
   ],
   "dduh.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "dea.gov.in": [
    "TLS unavailable",
@@ -4065,14 +4066,14 @@
    ""
   ],
   "delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "delhiarchives.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "delhihighcourt.nic.in": [
    "read",
@@ -4080,9 +4081,9 @@
    "2026-12-26"
   ],
   "delhijalboard.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "depmodisha.nic.in": [
    "timeout",
@@ -4090,7 +4091,7 @@
    ""
   ],
   "dept.ap.gov.in": [
-   "robots unavailable",
+   "unreachable",
    0,
    ""
   ],
@@ -4105,7 +4106,7 @@
    "2026-12-26"
   ],
   "des.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -4130,14 +4131,14 @@
    ""
   ],
   "dest.hp.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
   "development.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "devipatanmandal.nic.in": [
    "read",
@@ -4150,9 +4151,9 @@
    ""
   ],
   "dfc.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "dfe.gov.in": [
    "unsupported response",
@@ -4170,9 +4171,9 @@
    ""
   ],
   "dfs.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "dgaeroqa.gov.in": [
    "read",
@@ -4185,14 +4186,14 @@
    "2026-12-26"
   ],
   "dgciskol.gov.in": [
-   "robots unavailable",
+   "robots redirect outside scope",
    0,
    ""
   ],
   "dgehs.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "dghs.gov.in": [
    "unreachable",
@@ -4215,12 +4216,12 @@
    ""
   ],
   "dgmh.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "dgmr.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -4240,9 +4241,9 @@
    ""
   ],
   "dgvigilance.assam.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "dhanbad.dcourts.gov.in": [
    "read",
@@ -4255,9 +4256,9 @@
    ""
   ],
   "dhas.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "dhcmediation.nic.in": [
    "timeout",
@@ -4270,7 +4271,7 @@
    ""
   ],
   "dhr.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -4280,7 +4281,7 @@
    "2026-12-26"
   ],
   "dhs.goa.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -4295,7 +4296,7 @@
    ""
   ],
   "dhte.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -4305,7 +4306,7 @@
    ""
   ],
   "dic.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -4315,7 +4316,7 @@
    "2026-12-26"
   ],
   "diet.utl.gov.in": [
-   "robots unavailable",
+   "robots HTTP 500",
    0,
    ""
   ],
@@ -4355,7 +4356,7 @@
    ""
   ],
   "digitalindia.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -4365,7 +4366,7 @@
    ""
   ],
   "digitallocker.gov.in": [
-   "robots unavailable",
+   "robots redirect outside scope",
    0,
    ""
   ],
@@ -4380,7 +4381,7 @@
    ""
   ],
   "dipr.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -4445,12 +4446,12 @@
    "2026-12-26"
   ],
   "divcomjammu.gov.in": [
-   "robots unavailable",
+   "robots HTTP 204",
    0,
    ""
   ],
   "divcomkashmir.jk.gov.in": [
-   "robots unavailable",
+   "robots HTTP 204",
    0,
    ""
   ],
@@ -4460,27 +4461,27 @@
    "2026-12-26"
   ],
   "dkkd.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "dkp.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "dks.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "dkvib.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "dla.gov.in": [
-   "robots unavailable",
+   "robots HTTP 500",
    0,
    ""
   ],
@@ -4495,19 +4496,19 @@
    ""
   ],
   "dmamod.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "dmb.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "dmc.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "dme.telangana.gov.in": [
    "timeout",
@@ -4540,7 +4541,7 @@
    ""
   ],
   "dmi.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -4555,7 +4556,7 @@
    ""
   ],
   "dmr.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -4585,7 +4586,7 @@
    ""
   ],
   "dof.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -4635,17 +4636,17 @@
    ""
   ],
   "dpe.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "dpgs.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "dpiit.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -4660,9 +4661,9 @@
    ""
   ],
   "dpp.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "dppf.gujarat.gov.in": [
    "timeout",
@@ -4705,14 +4706,14 @@
    ""
   ],
   "drkp.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "drn.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "drt.gov.in": [
    "no readable links",
@@ -4725,9 +4726,9 @@
    ""
   ],
   "drugs.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "drugs.karnataka.gov.in": [
    "timeout",
@@ -4740,14 +4741,14 @@
    ""
   ],
   "dsacs.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "dsfdc.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "dsmru.up.nic.in": [
    "TLS unavailable",
@@ -4765,7 +4766,7 @@
    "2026-12-26"
   ],
   "dstpcc.andamannicobar.gov.in": [
-   "robots unavailable",
+   "robots redirect outside scope",
    0,
    ""
   ],
@@ -4775,7 +4776,7 @@
    "2026-12-26"
   ],
   "dsya.goa.gov.in": [
-   "robots unavailable",
+   "robots HTTP 500",
    0,
    ""
   ],
@@ -4885,7 +4886,7 @@
    ""
   ],
   "eands.da.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -4930,7 +4931,7 @@
    ""
   ],
   "ecabinet.arunachal.gov.in": [
-   "timeout",
+   "size limit",
    0,
    ""
   ],
@@ -4990,7 +4991,7 @@
    "2026-12-26"
   ],
   "ecostat.hp.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -5040,7 +5041,7 @@
    ""
   ],
   "edistrict.hp.gov.in": [
-   "robots unavailable",
+   "unreachable",
    0,
    ""
   ],
@@ -5080,9 +5081,9 @@
    ""
   ],
   "education.kerala.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "education.nagaland.gov.in": [
    "read",
@@ -5170,7 +5171,7 @@
    ""
   ],
   "elms.ayush.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -5200,7 +5201,7 @@
    "2026-12-26"
   ],
   "emerginghimachal.hp.gov.in": [
-   "unreachable",
+   "timeout",
    0,
    ""
   ],
@@ -5325,7 +5326,7 @@
    ""
   ],
   "envcc.goa.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -5335,9 +5336,9 @@
    ""
   ],
   "environment.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "environment.rajasthan.gov.in": [
    "timeout",
@@ -5395,9 +5396,9 @@
    "2026-12-26"
   ],
   "eow.mp.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "epanchayat.telangana.gov.in": [
    "timeout",
@@ -5415,7 +5416,7 @@
    ""
   ],
   "eparinam.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -5480,9 +5481,9 @@
    ""
   ],
   "epos.kerala.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "epostr.gov.in": [
    "access restricted",
@@ -5490,9 +5491,9 @@
    ""
   ],
   "eprastuti.assam.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "eproc.cgstate.gov.in": [
    "timeout",
@@ -5580,7 +5581,7 @@
    "2026-12-26"
   ],
   "esanjeevani.mohfw.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -5630,7 +5631,7 @@
    ""
   ],
   "esfc.ap.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -5690,12 +5691,12 @@
    ""
   ],
   "excise.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "excise.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -5720,7 +5721,7 @@
    "2026-12-26"
   ],
   "excise.up.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -5735,7 +5736,7 @@
    ""
   ],
   "extensionreforms.da.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -5775,7 +5776,7 @@
    "2026-12-26"
   ],
   "farmech.dac.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -5840,7 +5841,7 @@
    ""
   ],
   "fcsca.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -5905,9 +5906,9 @@
    ""
   ],
   "finance.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "finance.jharkhand.gov.in": [
    "timeout",
@@ -5930,14 +5931,14 @@
    "2026-12-26"
   ],
   "finance.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "finance.nagaland.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "finance.odisha.gov.in": [
    "timeout",
@@ -5990,7 +5991,7 @@
    ""
   ],
   "fisheries.ap.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -6010,7 +6011,7 @@
    "2026-12-26"
   ],
   "fisheries.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -6025,7 +6026,7 @@
    "2026-12-26"
   ],
   "fisheries.utl.gov.in": [
-   "timeout",
+   "no readable links",
    0,
    ""
   ],
@@ -6050,12 +6051,12 @@
    ""
   ],
   "fmuniversity.nic.in": [
-   "robots unavailable",
+   "robots HTTP 500",
    0,
    ""
   ],
   "food.hp.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -6075,12 +6076,12 @@
    ""
   ],
   "foodsafety.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "forensic.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -6090,9 +6091,9 @@
    "2026-12-26"
   ],
   "forest.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "forest.goa.gov.in": [
    "read",
@@ -6115,7 +6116,7 @@
    ""
   ],
   "forest.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -6150,7 +6151,7 @@
    ""
   ],
   "forests.ap.gov.in": [
-   "unreachable",
+   "timeout",
    0,
    ""
   ],
@@ -6165,7 +6166,7 @@
    ""
   ],
   "fri.icfre.gov.in": [
-   "robots unavailable",
+   "robots HTTP 500",
    0,
    ""
   ],
@@ -6175,14 +6176,14 @@
    ""
   ],
   "fsas.agriwelfare.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "fsd.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "fsdaup.gov.in": [
    "timeout",
@@ -6225,9 +6226,9 @@
    ""
   ],
   "gad.assam.gov.in": [
-   "timeout",
-   0,
-   ""
+   "read",
+   1,
+   "2026-12-26"
   ],
   "gad.cg.gov.in": [
    "timeout",
@@ -6235,9 +6236,9 @@
    ""
   ],
   "gad.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "gad.gujarat.gov.in": [
    "timeout",
@@ -6255,7 +6256,7 @@
    "2026-12-26"
   ],
   "gad.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -6275,7 +6276,7 @@
    "2026-12-26"
   ],
   "ganc.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -6310,7 +6311,7 @@
    "2026-12-26"
   ],
   "gazetteer.karnataka.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -6350,14 +6351,14 @@
    ""
   ],
   "gdch.goa.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "gdd.assam.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "gdp.nic.in": [
    "unreachable",
@@ -6385,7 +6386,7 @@
    ""
   ],
   "gem.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -6405,7 +6406,7 @@
    ""
   ],
   "ghb.goa.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -6455,7 +6456,7 @@
    "2026-12-26"
   ],
   "gjfr.agristack.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -6465,7 +6466,7 @@
    ""
   ],
   "global.ayush.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -6475,9 +6476,9 @@
    ""
   ],
   "gmch.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "gmchassam.gov.in": [
    "timeout",
@@ -6495,9 +6496,9 @@
    ""
   ],
   "go.lsgkerala.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "goa.nalsa.gov.in": [
    "read",
@@ -6525,12 +6526,12 @@
    ""
   ],
   "goagst.gov.in": [
-   "robots unavailable",
+   "robots redirect outside scope",
    0,
    ""
   ],
   "goamuseum.gov.in": [
-   "robots unavailable",
+   "robots redirect outside scope",
    0,
    ""
   ],
@@ -6555,7 +6556,7 @@
    ""
   ],
   "goir.ap.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -6580,7 +6581,7 @@
    "2026-12-26"
   ],
   "gpb.goa.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -6660,9 +6661,9 @@
    ""
   ],
   "gsja.nic.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "gssa.goa.gov.in": [
    "TLS unavailable",
@@ -6725,9 +6726,9 @@
    "2026-12-26"
   ],
   "gujarathighcourt.nic.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "gujarathousingboard.gujarat.gov.in": [
    "timeout",
@@ -6760,7 +6761,7 @@
    ""
   ],
   "gwaliordivisionmp.nic.in": [
-   "robots unavailable",
+   "robots HTTP 204",
    0,
    ""
   ],
@@ -6770,7 +6771,7 @@
    ""
   ],
   "gyanbharatam.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -6960,12 +6961,12 @@
    ""
   ],
   "health.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "health.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -6985,9 +6986,9 @@
    "2026-12-26"
   ],
   "heavyindustries.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "hed.karnataka.gov.in": [
    "timeout",
@@ -7115,7 +7116,7 @@
    "2026-12-26"
   ],
   "himcoste.hp.gov.in": [
-   "unreachable",
+   "timeout",
    0,
    ""
   ],
@@ -7130,14 +7131,14 @@
    ""
   ],
   "hingolipolice.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "hjbhabhaiti.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "hkmsl.gov.in": [
    "unreachable",
@@ -7180,9 +7181,9 @@
    ""
   ],
   "home.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "home.gujarat.gov.in": [
    "timeout",
@@ -7200,7 +7201,7 @@
    "2026-12-26"
   ],
   "home.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -7230,9 +7231,9 @@
    ""
   ],
   "homeandpolitical.assam.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "homeharyana.gov.in": [
    "unreachable",
@@ -7245,9 +7246,9 @@
    ""
   ],
   "homeopathy.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "horti.tripura.gov.in": [
    "timeout",
@@ -7265,7 +7266,7 @@
    ""
   ],
   "horticulture.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -7350,7 +7351,7 @@
    ""
   ],
   "hpfr.agristack.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -7395,7 +7396,7 @@
    ""
   ],
   "hpsvacb.hp.gov.in": [
-   "unreachable",
+   "timeout",
    0,
    ""
   ],
@@ -7430,7 +7431,7 @@
    ""
   ],
   "hrfr.agristack.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -7460,9 +7461,9 @@
    ""
   ],
   "hslc.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "hslsa.gov.in": [
    "TLS unavailable",
@@ -7535,9 +7536,9 @@
    ""
   ],
   "icds.gov.in": [
-   "robots unavailable",
-   0,
-   ""
+   "read",
+   1,
+   "2026-12-26"
   ],
   "icdsonline.bih.nic.in": [
    "timeout",
@@ -7555,7 +7556,7 @@
    ""
   ],
   "idsp.mohfw.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -7565,14 +7566,14 @@
    ""
   ],
   "ifbgoa.goa.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "ifc.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "ifcjmu.gov.in": [
    "timeout",
@@ -7585,7 +7586,7 @@
    "2026-12-26"
   ],
   "ifmis.telangana.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -7600,7 +7601,7 @@
    ""
   ],
   "iforms.mponline.gov.in": [
-   "robots unavailable",
+   "robots redirect outside scope",
    0,
    ""
   ],
@@ -7615,7 +7616,7 @@
    ""
   ],
   "ifsl.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -7625,9 +7626,9 @@
    ""
   ],
   "ignca.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "igprgvs.rajasthan.gov.in": [
    "timeout",
@@ -7640,9 +7641,9 @@
    "2026-12-26"
   ],
   "ihbas.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "ihip.mohfw.gov.in": [
    "read",
@@ -7725,7 +7726,7 @@
    "2026-12-26"
   ],
   "incometaxindia.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -7800,7 +7801,7 @@
    ""
   ],
   "indianculture.gov.in": [
-   "robots unavailable",
+   "robots redirect outside scope",
    0,
    ""
   ],
@@ -7850,9 +7851,9 @@
    ""
   ],
   "industries.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "industries.ladakh.gov.in": [
    "timeout",
@@ -7860,7 +7861,7 @@
    ""
   ],
   "industries.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -7880,9 +7881,9 @@
    ""
   ],
   "industriescom.assam.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "industrieskashmir.nic.in": [
    "unreachable",
@@ -7895,7 +7896,7 @@
    ""
   ],
   "infohub.ayush.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -7975,14 +7976,14 @@
    "2026-12-26"
   ],
   "ipc.gov.in": [
-   "robots unavailable",
+   "robots HTTP 500",
    0,
    ""
   ],
   "ipft.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "iph.hp.gov.in": [
    "timeout",
@@ -7990,7 +7991,7 @@
    ""
   ],
   "iphb.goa.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -8045,7 +8046,7 @@
    ""
   ],
   "irrigation.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -8070,7 +8071,7 @@
    "2026-12-26"
   ],
   "ism.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -8090,9 +8091,9 @@
    ""
   ],
   "it.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "it.maharashtra.gov.in": [
    "read",
@@ -8115,7 +8116,7 @@
    ""
   ],
   "itanagar.nic.in": [
-   "robots unavailable",
+   "robots HTTP 204",
    0,
    ""
   ],
@@ -8155,9 +8156,9 @@
    ""
   ],
   "itijaffarpur.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "itimargao.goa.gov.in": [
    "TLS unavailable",
@@ -8330,7 +8331,7 @@
    ""
   ],
   "jerc.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -8460,7 +8461,7 @@
    ""
   ],
   "jkgad.nic.in": [
-   "robots unavailable",
+   "HTTP 400",
    0,
    ""
   ],
@@ -8660,7 +8661,7 @@
    ""
   ],
   "jute.dac.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -8800,7 +8801,7 @@
    ""
   ],
   "kisansuvidha.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -8845,7 +8846,7 @@
    "2026-12-26"
   ],
   "kolkatacollectorate.wb.gov.in": [
-   "robots unavailable",
+   "robots HTTP 204",
    0,
    ""
   ],
@@ -8885,7 +8886,7 @@
    ""
   ],
   "krishi-dss.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -8905,12 +8906,12 @@
    ""
   ],
   "krishinivesh.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "krishivistar.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -9015,7 +9016,7 @@
    ""
   ],
   "kvklawngtlai.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -9025,7 +9026,7 @@
    ""
   ],
   "kvkserchhip.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -9035,7 +9036,7 @@
    ""
   ],
   "kym.nadaindia.yas.gov.in": [
-   "robots unavailable",
+   "access restricted",
    0,
    ""
   ],
@@ -9080,7 +9081,7 @@
    "2026-12-26"
   ],
   "labour.nagaland.gov.in": [
-   "timeout",
+   "TLS unavailable",
    0,
    ""
   ],
@@ -9095,7 +9096,7 @@
    "2026-12-26"
   ],
   "labour.telangana.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -9120,17 +9121,17 @@
    "2026-12-26"
   ],
   "lac.hp.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
   "lad.hp.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
   "lad.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -9145,7 +9146,7 @@
    "2026-12-26"
   ],
   "lakshadweep.gov.in": [
-   "robots unavailable",
+   "robots HTTP 204",
    0,
    ""
   ],
@@ -9155,17 +9156,17 @@
    "2026-12-26"
   ],
   "lalitkala.gov.in": [
-   "robots unavailable",
+   "robots redirect outside scope",
    0,
    ""
   ],
   "landj.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "landrevenue.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -9230,7 +9231,7 @@
    "2026-12-26"
   ],
   "lesde.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -9295,9 +9296,9 @@
    "2026-12-26"
   ],
   "lokayukta.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "lokshikayat.bihar.gov.in": [
    "read",
@@ -9375,9 +9376,9 @@
    "2026-12-26"
   ],
   "mahaforest.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "mahagst.gov.in": [
    "timeout",
@@ -9405,9 +9406,9 @@
    ""
   ],
   "maharera.maharashtra.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "mahasilk.maharashtra.gov.in": [
    "read",
@@ -9435,7 +9436,7 @@
    ""
   ],
   "maisp.ayush.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -9465,7 +9466,7 @@
    "2026-12-26"
   ],
   "manireda.mn.gov.in": [
-   "timeout",
+   "size limit",
    0,
    ""
   ],
@@ -9520,7 +9521,7 @@
    "2026-12-26"
   ],
   "mcc.nic.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -9555,7 +9556,7 @@
    "2026-12-26"
   ],
   "mdoner.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -9695,7 +9696,7 @@
    ""
   ],
   "megrssa.nic.in": [
-   "robots unavailable",
+   "timeout",
    0,
    ""
   ],
@@ -9730,7 +9731,7 @@
    ""
   ],
   "meity.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -9745,7 +9746,7 @@
    ""
   ],
   "metrology.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -9775,9 +9776,9 @@
    "2026-12-26"
   ],
   "mgpgi.py.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "mgsipa.punjab.gov.in": [
    "timeout",
@@ -9795,12 +9796,12 @@
    ""
   ],
   "mhcyber.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "mhfr.agristack.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -9810,12 +9811,12 @@
    "2026-12-26"
   ],
   "mic.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "mifco.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -9825,7 +9826,7 @@
    ""
   ],
   "minerals.jharkhand.gov.in": [
-   "robots unavailable",
+   "robots redirect outside scope",
    0,
    ""
   ],
@@ -9885,7 +9886,7 @@
    ""
   ],
   "missionyuva.jk.gov.in": [
-   "robots unavailable",
+   "robots redirect outside scope",
    0,
    ""
   ],
@@ -9900,12 +9901,12 @@
    "2026-12-26"
   ],
   "mizoculture.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "mizokvib.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -9960,7 +9961,7 @@
    "2026-12-26"
   ],
   "moes.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -9970,17 +9971,17 @@
    ""
   ],
   "mohfw.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "mohua.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "movcd.dac.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -10015,7 +10016,7 @@
    "2026-12-26"
   ],
   "mpcdsrindia.mohfw.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -10045,7 +10046,7 @@
    ""
   ],
   "mpfr.agristack.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -10155,7 +10156,7 @@
    ""
   ],
   "mpurb.megeducation.gov.in": [
-   "robots unavailable",
+   "timeout",
    0,
    ""
   ],
@@ -10170,7 +10171,7 @@
    "2026-12-26"
   ],
   "msegs.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -10330,7 +10331,7 @@
    ""
   ],
   "namodronedidi.da.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -10365,12 +10366,12 @@
    ""
   ],
   "naturalfarming.dac.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "navpen.indiannavy.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -10380,12 +10381,12 @@
    ""
   ],
   "nbb.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "nbm.da.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -10400,7 +10401,7 @@
    ""
   ],
   "ncahp.abdm.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -10415,7 +10416,7 @@
    ""
   ],
   "ncdc.mohfw.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -10440,14 +10441,14 @@
    ""
   ],
   "ncfc.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "ncjmh.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "nclat.nic.in": [
    "read",
@@ -10455,9 +10456,9 @@
    "2026-12-26"
   ],
   "nclt.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "ncrpbgis.nic.in": [
    "timeout",
@@ -10470,7 +10471,7 @@
    "2026-12-26"
   ],
   "ncvbdc.mohfw.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -10510,9 +10511,9 @@
    ""
   ],
   "netzeroindia.moef.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "nextgen.ehospital.gov.in": [
    "timeout",
@@ -10535,12 +10536,12 @@
    ""
   ],
   "nfsm.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "ngdrs.assam.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -10560,7 +10561,7 @@
    "2026-12-26"
   ],
   "nha.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -10600,9 +10601,9 @@
    ""
   ],
   "nhrc.nic.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "nia.nic.in": [
    "read",
@@ -10700,7 +10701,7 @@
    ""
   ],
   "niti.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -10745,7 +10746,7 @@
    ""
   ],
   "nmeo.dac.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -10755,7 +10756,7 @@
    ""
   ],
   "nmr-nmc.abdm.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -10785,7 +10786,7 @@
    ""
   ],
   "nraa.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -10855,9 +10856,9 @@
    "2026-12-26"
   ],
   "ntca.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "nti.gov.in": [
    "read",
@@ -10870,7 +10871,7 @@
    ""
   ],
   "nutricereals.dac.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -10995,7 +10996,7 @@
    ""
   ],
   "oilseeds.dac.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -11010,7 +11011,7 @@
    ""
   ],
   "ojee.admissions.nic.in": [
-   "robots unavailable",
+   "robots redirect outside scope",
    0,
    ""
   ],
@@ -11025,7 +11026,7 @@
    "2026-12-26"
   ],
   "oneclick.cgstate.gov.in": [
-   "robots unavailable",
+   "robots redirect outside scope",
    0,
    ""
   ],
@@ -11045,12 +11046,12 @@
    ""
   ],
   "onlineap.meeseva.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
   "onlineemploymentportal.delhi.gov.in": [
-   "robots unavailable",
+   "robots HTTP 503",
    0,
    ""
   ],
@@ -11150,7 +11151,7 @@
    ""
   ],
   "panchayat.hp.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -11160,7 +11161,7 @@
    ""
   ],
   "parakh.aicte.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -11220,7 +11221,7 @@
    ""
   ],
   "pbfr.agristack.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -11245,9 +11246,9 @@
    ""
   ],
   "pca.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "pcb.ap.gov.in": [
    "unreachable",
@@ -11330,9 +11331,9 @@
    ""
   ],
   "pgc.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "pgimsrmumbai.esic.gov.in": [
    "timeout",
@@ -11355,14 +11356,14 @@
    ""
   ],
   "pharma-dept.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "pharmacy.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "pharmacy.mponline.gov.in": [
    "read",
@@ -11370,7 +11371,7 @@
    "2026-12-26"
   ],
   "phd.dic.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -11385,7 +11386,7 @@
    "2026-12-26"
   ],
   "phr.abdm.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -11425,7 +11426,7 @@
    "2026-12-26"
   ],
   "pmayg.dord.gov.in": [
-   "robots unavailable",
+   "robots HTTP 401",
    0,
    ""
   ],
@@ -11490,7 +11491,7 @@
    ""
   ],
   "pmksy.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -11520,7 +11521,7 @@
    ""
   ],
   "pmsma.mohfw.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -11605,9 +11606,9 @@
    ""
   ],
   "powerlak.utl.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "ppcb.punjab.gov.in": [
    "timeout",
@@ -11615,12 +11616,12 @@
    ""
   ],
   "ppqs.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "pps.telangana.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -11655,7 +11656,7 @@
    ""
   ],
   "presidentofindia.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -11680,7 +11681,7 @@
    ""
   ],
   "psc.ap.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -11720,7 +11721,7 @@
    ""
   ],
   "pulsesmission.da.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -11735,9 +11736,9 @@
    ""
   ],
   "punjabagro.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "punjabcooperation.punjab.gov.in": [
    "timeout",
@@ -11785,7 +11786,7 @@
    "2026-12-26"
   ],
   "pwd.utl.gov.in": [
-   "robots unavailable",
+   "robots HTTP 500",
    0,
    ""
   ],
@@ -11885,12 +11886,12 @@
    ""
   ],
   "rashtraparv.mod.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "rashtriyapashubima.dahd.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -11935,9 +11936,9 @@
    ""
   ],
   "rcs.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "rcs.tn.gov.in": [
    "redirect outside scope",
@@ -11995,7 +11996,7 @@
    ""
   ],
   "rdpri.andamannicobar.gov.in": [
-   "robots unavailable",
+   "robots redirect outside scope",
    0,
    ""
   ],
@@ -12030,12 +12031,12 @@
    ""
   ],
   "recruitment.rajasthan.gov.in": [
-   "timeout",
+   "robots HTTP 503",
    0,
    ""
   ],
   "reg.goa.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -12200,7 +12201,7 @@
    "2026-12-26"
   ],
   "rjfr.agristack.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -12210,7 +12211,7 @@
    ""
   ],
   "rkvy.da.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -12230,7 +12231,7 @@
    ""
   ],
   "rmlh.nic.in": [
-   "robots unavailable",
+   "robots redirect outside scope",
    0,
    ""
   ],
@@ -12255,7 +12256,7 @@
    ""
   ],
   "rohtangpermits.hp.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -12265,7 +12266,7 @@
    ""
   ],
   "rojgar.mahaswayam.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -12350,7 +12351,7 @@
    ""
   ],
   "rtgs.ap.gov.in": [
-   "unreachable",
+   "timeout",
    0,
    ""
   ],
@@ -12410,9 +12411,9 @@
    ""
   ],
   "rusa.assam.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "rythubandhu.telangana.gov.in": [
    "unreachable",
@@ -12430,7 +12431,7 @@
    "2026-12-26"
   ],
   "sagardivisionmp.nic.in": [
-   "robots unavailable",
+   "robots HTTP 204",
    0,
    ""
   ],
@@ -12455,9 +12456,9 @@
    ""
   ],
   "sahityakalaparishad.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "sainik.telangana.gov.in": [
    "no readable links",
@@ -12525,9 +12526,9 @@
    ""
   ],
   "sanskritacademy.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "saralharyana.gov.in": [
    "timeout",
@@ -12595,7 +12596,7 @@
    ""
   ],
   "scert.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -12655,7 +12656,7 @@
    ""
   ],
   "schooleducation.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -12685,7 +12686,7 @@
    "2026-12-26"
   ],
   "sdasrinagar.jk.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -12710,7 +12711,7 @@
    ""
   ],
   "seednet.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -12720,7 +12721,7 @@
    ""
   ],
   "seedtrace.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -12765,9 +12766,9 @@
    ""
   ],
   "session.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "sevafirst.mic.gov.in": [
    "read",
@@ -12870,9 +12871,9 @@
    "2026-12-26"
   ],
   "shmch.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "shramadhan.jharkhand.gov.in": [
    "TLS unavailable",
@@ -12935,9 +12936,9 @@
    ""
   ],
   "sikkimfcs.sikkim.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "sikkimlrdm.gov.in": [
    "timeout",
@@ -12970,12 +12971,12 @@
    ""
   ],
   "sird.nagaland.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "sirdpr.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -13030,7 +13031,7 @@
    ""
   ],
   "sldc.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -13040,7 +13041,7 @@
    ""
   ],
   "slusi.da.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -13100,12 +13101,12 @@
    ""
   ],
   "soil.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "soilhealth.dac.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -13120,9 +13121,9 @@
    ""
   ],
   "spb.kerala.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "spc.cg.gov.in": [
    "timeout",
@@ -13140,12 +13141,12 @@
    ""
   ],
   "sports.andamannicobar.gov.in": [
-   "robots unavailable",
+   "robots redirect outside scope",
    0,
    ""
   ],
   "sportscouncil.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -13260,7 +13261,7 @@
    ""
   ],
   "stopchildmarriage.wcd.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -13275,7 +13276,7 @@
    ""
   ],
   "subhadra.odisha.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -13285,7 +13286,7 @@
    ""
   ],
   "sugarcane.dac.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -13295,7 +13296,7 @@
    "2026-12-26"
   ],
   "support.mybharat.gov.in": [
-   "timeout",
+   "robots exclusion",
    0,
    ""
   ],
@@ -13355,7 +13356,7 @@
    "2026-12-26"
   ],
   "swreis.ap.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -13455,7 +13456,7 @@
    ""
   ],
   "tender.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -13505,7 +13506,7 @@
    ""
   ],
   "tgfactories.cgg.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -13550,12 +13551,12 @@
    ""
   ],
   "tiharprisons.delhi.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "tlfr.agristack.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -13565,7 +13566,7 @@
    ""
   ],
   "tmnehs.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -13620,7 +13621,7 @@
    ""
   ],
   "tnpds.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -13640,7 +13641,7 @@
    ""
   ],
   "tnslurb.tn.gov.in": [
-   "robots unavailable",
+   "timeout",
    0,
    ""
   ],
@@ -13660,7 +13661,7 @@
    "2026-12-26"
   ],
   "tobaccocontrol.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -13690,9 +13691,9 @@
    "2026-12-26"
   ],
   "traffic.delhipolice.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "traffic.haryanapolice.gov.in": [
    "timeout",
@@ -13875,7 +13876,7 @@
    ""
   ],
   "uerc.gov.in": [
-   "robots unavailable",
+   "robots redirect outside scope",
    0,
    ""
   ],
@@ -13920,7 +13921,7 @@
    ""
   ],
   "upag.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -13960,14 +13961,14 @@
    ""
   ],
   "upecoboard.up.gov.in": [
-   "timeout",
+   "no readable links",
    0,
    ""
   ],
   "upeida.up.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "upforest.gov.in": [
    "timeout",
@@ -14025,7 +14026,7 @@
    ""
   ],
   "upnrhm.gov.in": [
-   "robots unavailable",
+   "robots redirect outside scope",
    0,
    ""
   ],
@@ -14110,7 +14111,7 @@
    "2026-12-26"
   ],
   "utckarsh.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -14130,17 +14131,17 @@
    "2026-12-26"
   ],
   "uwin.mohfw.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "uwinselfregistration.mohfw.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "uwinvaccinator.mohfw.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -14155,7 +14156,7 @@
    ""
   ],
   "vat.goa.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -14250,7 +14251,7 @@
    "2026-12-26"
   ],
   "vptax.tnrd.tn.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -14500,7 +14501,7 @@
    ""
   ],
   "www.abc.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -14595,7 +14596,7 @@
    ""
   ],
   "www.ap.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -14605,12 +14606,12 @@
    ""
   ],
   "www.apdascac.ap.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
   "www.apexports.ap.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -14630,17 +14631,17 @@
    ""
   ],
   "www.apprenticeshipindia.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "www.apsdps.ap.gov.in": [
-   "unreachable",
+   "timeout",
    0,
    ""
   ],
   "www.apsecm.ap.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -14650,7 +14651,7 @@
    "2026-12-26"
   ],
   "www.aptemples.ap.gov.in": [
-   "unreachable",
+   "timeout",
    0,
    ""
   ],
@@ -14660,7 +14661,7 @@
    ""
   ],
   "www.artandculture.goa.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -14700,7 +14701,7 @@
    ""
   ],
   "www.bharat5glabs.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -14720,7 +14721,7 @@
    ""
   ],
   "www.brics2026.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -14730,7 +14731,7 @@
    ""
   ],
   "www.bsf.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -14770,7 +14771,7 @@
    ""
   ],
   "www.cgg.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -14810,12 +14811,12 @@
    ""
   ],
   "www.cipet.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "www.civilaviation.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -14870,7 +14871,7 @@
    ""
   ],
   "www.cpct.mp.gov.in": [
-   "robots unavailable",
+   "HTTP 400",
    0,
    ""
   ],
@@ -14900,9 +14901,9 @@
    ""
   ],
   "www.crridom.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "www.csk.gov.in": [
    "read",
@@ -14955,14 +14956,14 @@
    ""
   ],
   "www.derc.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "www.desw.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "www.dfes.goa.gov.in": [
    "TLS unavailable",
@@ -14970,9 +14971,9 @@
    ""
   ],
   "www.dgca.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "www.dge.tn.gov.in": [
    "TLS unavailable",
@@ -14980,7 +14981,7 @@
    ""
   ],
   "www.dgft.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -15000,7 +15001,7 @@
    "2026-12-26"
   ],
   "www.dhtc.goa.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -15025,7 +15026,7 @@
    "2026-12-26"
   ],
   "www.dodmod.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -15035,7 +15036,7 @@
    ""
   ],
   "www.dos.gov.in": [
-   "robots unavailable",
+   "robots redirect outside scope",
    0,
    ""
   ],
@@ -15075,7 +15076,7 @@
    "2026-12-26"
   ],
   "www.education.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -15250,7 +15251,7 @@
    ""
   ],
   "www.gad.ap.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -15260,9 +15261,9 @@
    ""
   ],
   "www.gbpihed.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "www.gcelt.gov.in": [
    "read",
@@ -15280,12 +15281,12 @@
    ""
   ],
   "www.goa.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "www.goaelectricity.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -15345,7 +15346,7 @@
    "2026-12-26"
   ],
   "www.hp.gov.in": [
-   "unreachable",
+   "timeout",
    0,
    ""
   ],
@@ -15360,7 +15361,7 @@
    ""
   ],
   "www.hrb.wb.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -15375,7 +15376,7 @@
    ""
   ],
   "www.hyderabadwater.gov.in": [
-   "robots unavailable",
+   "robots redirect outside scope",
    0,
    ""
   ],
@@ -15395,7 +15396,7 @@
    ""
   ],
   "www.iepf.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -15460,7 +15461,7 @@
    "2026-12-26"
   ],
   "www.indiabudget.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -15485,7 +15486,7 @@
    ""
   ],
   "www.investindia.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -15515,7 +15516,7 @@
    ""
   ],
   "www.jalshakti-ddws.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -15555,9 +15556,9 @@
    ""
   ],
   "www.keralaenergy.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "www.kic.gov.in": [
    "timeout",
@@ -15625,7 +15626,7 @@
    "2026-12-26"
   ],
   "www.mca.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -15635,7 +15636,7 @@
    "2026-12-26"
   ],
   "www.mea.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -15665,7 +15666,7 @@
    "2026-12-26"
   ],
   "www.mines.ap.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -15675,27 +15676,27 @@
    ""
   ],
   "www.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "www.mkisan.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "www.moci.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "www.mod.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "www.mohfw-dohfw.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -15730,9 +15731,9 @@
    ""
   ],
   "www.mponline.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "www.mppcb.mp.gov.in": [
    "timeout",
@@ -15760,14 +15761,14 @@
    ""
   ],
   "www.mrb.tn.gov.in": [
-   "timeout",
+   "TLS unavailable",
    0,
    ""
   ],
   "www.mshrc.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "www.myscheme.gov.in": [
    "read",
@@ -15805,9 +15806,9 @@
    ""
   ],
   "www.niphtr.mohfw.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "www.nou.nic.in": [
    "timeout",
@@ -15825,9 +15826,9 @@
    ""
   ],
   "www.nsws.gov.in": [
-   "robots unavailable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "www.nudm.mohua.gov.in": [
    "read",
@@ -15880,7 +15881,7 @@
    ""
   ],
   "www.pmsangrahalaya.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -15895,7 +15896,7 @@
    ""
   ],
   "www.ports.goa.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -15975,7 +15976,7 @@
    ""
   ],
   "www.sci.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -16170,7 +16171,7 @@
    ""
   ],
   "www.trade.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
@@ -16270,19 +16271,19 @@
    "2026-12-26"
   ],
   "zeropovertyp4.ap.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
   "zidco.mizoram.gov.in": [
-   "robots unavailable",
+   "HTTP 403",
    0,
    ""
   ],
   "zsi.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "zsienvis.nic.in": [
    "unreachable",
@@ -16291,46 +16292,52 @@
   ]
  },
  "stats": {
-  "timeout": 1312,
-  "read": 761,
-  "robots unavailable": 383,
-  "unreachable": 376,
-  "access restricted": 32,
-  "TLS unavailable": 256,
-  "no readable links": 91,
-  "size limit": 5,
-  "robots exclusion": 14,
+  "timeout": 1253,
+  "read": 911,
+  "unreachable": 395,
+  "access restricted": 33,
+  "TLS unavailable": 258,
+  "no readable links": 95,
+  "HTTP 403": 212,
+  "robots redirect outside scope": 28,
+  "size limit": 7,
+  "robots exclusion": 15,
+  "robots HTTP 204": 9,
+  "robots HTTP 401": 2,
   "HTTP 404": 2,
   "redirect outside scope": 16,
   "unsupported response": 6,
+  "HTTP 400": 3,
   "outside scope": 1,
+  "robots HTTP 500": 7,
   "HTTP 503": 1,
+  "robots HTTP 503": 2,
   "HTTP 401": 1
  },
  "history": [
   {
    "date": "2026-12-26",
    "checked": [
+    "Delhi Police · Gazette",
     "Parliament of India · Parliament",
     "TRAI · Technology",
     "UIDAI · Official Memorandum",
     "UIDAI · Circular",
     "UIDAI · Gazette",
     "UIDAI · Authentication",
-    "UIDAI · Enrolment & Update"
+    "UIDAI · Enrolment & Update",
+    "UIDAI · Press release"
    ],
    "failed": [
     "PIB · Press release",
-    "Delhi Police · Gazette",
     "India Code · Act",
     "DoPT · Government notices",
-    "Supreme Court of India · Courts",
-    "UIDAI · Press release"
+    "Supreme Court of India · Courts"
    ],
    "visited": 3257,
-   "read": 761,
-   "found": 14,
-   "added": 65
+   "read": 911,
+   "found": 16,
+   "added": 76
   }
  ],
  "health": [
@@ -16343,25 +16350,25 @@
    "attempts": [
     {
      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1",
-     "status": "robots unavailable"
+     "status": "HTTP 403"
     },
     {
      "url": "https://www.pib.gov.in/AllReleasem.aspx?lang=1&reg=1",
-     "status": "robots unavailable"
+     "status": "HTTP 403"
     },
     {
      "url": "https://www.pib.gov.in/AllRelease.aspx?lang=1&reg=46",
-     "status": "robots unavailable"
+     "status": "HTTP 403"
     }
    ],
-   "error": "robots unavailable",
+   "error": "HTTP 403",
    "ok": ""
   },
   {
    "name": "Delhi Police · Gazette",
-   "url": "https://www.delhipolice.gov.in/Gazette",
-   "mode": "unavailable",
-   "seen": 0,
+   "url": "https://kpkb.delhipolice.gov.in/Gazette",
+   "mode": "listing",
+   "seen": 44,
    "matches": 0,
    "attempts": [
     {
@@ -16373,12 +16380,12 @@
      "status": "unreachable"
     },
     {
-     "url": "https://delhipolice.mha.gov.in/Gazette",
-     "status": "unreachable"
+     "url": "https://kpkb.delhipolice.gov.in/Gazette",
+     "status": "listing"
     }
    ],
-   "error": "unreachable",
-   "ok": ""
+   "error": "",
+   "ok": "2026-12-26"
   },
   {
    "name": "India Code · Act",
@@ -16389,18 +16396,18 @@
    "attempts": [
     {
      "url": "https://www.indiacode.nic.in/handle/123456789/2160",
-     "status": "robots unavailable"
+     "status": "robots redirect outside scope"
     },
     {
      "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/2160",
-     "status": "robots unavailable"
+     "status": "robots redirect outside scope"
     },
     {
      "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2160/1/engaadhaar.pdf",
-     "status": "robots unavailable"
+     "status": "robots redirect outside scope"
     }
    ],
-   "error": "robots unavailable",
+   "error": "robots redirect outside scope",
    "ok": ""
   },
   {
@@ -16453,11 +16460,15 @@
      "status": "no readable entries"
     },
     {
-     "url": "https://dopt.gov.in/sites/default/files/AEBAS.pdf",
-     "status": "HTTP 404"
+     "url": "https://doptcirculars.nic.in/CircularSearch.aspx",
+     "status": "unreachable"
+    },
+    {
+     "url": "https://documents.doptcirculars.nic.in/D2/D02est/11013-9-2014-Estt-A-3.pdf",
+     "status": "timeout"
     }
    ],
-   "error": "HTTP 404",
+   "error": "timeout",
    "ok": ""
   },
   {
@@ -16469,10 +16480,10 @@
    "attempts": [
     {
      "url": "https://www.sci.gov.in/",
-     "status": "robots unavailable"
+     "status": "HTTP 403"
     }
    ],
-   "error": "robots unavailable",
+   "error": "HTTP 403",
    "ok": "2026-12-26"
   },
   {
@@ -16553,17 +16564,17 @@
   {
    "name": "UIDAI · Press release",
    "url": "https://uidai.gov.in/en/press-releases",
-   "mode": "unavailable",
-   "seen": 0,
-   "matches": 0,
+   "mode": "listing",
+   "seen": 9,
+   "matches": 9,
    "attempts": [
     {
      "url": "https://uidai.gov.in/en/press-releases",
-     "status": "no readable entries"
+     "status": "listing"
     }
    ],
-   "error": "no readable entries",
-   "ok": ""
+   "error": "",
+   "ok": "2026-12-26"
   }
  ],
  "items": [
@@ -17183,6 +17194,21 @@
    "id": "AUTO-ed2cf2eafcebb4950eae"
   },
   {
+   "title": "Face Authentication Adoption Surges to 80% as DLC Campaign 5 Generates Nearly 40 Lakh Certificates in First Five Days: Dr. Jitendra Singh",
+   "url": "https://uidai.gov.in/en/press-releases",
+   "source": "https://uidai.gov.in/en/press-releases",
+   "category": "Press release",
+   "authority": "UIDAI",
+   "date": "2026-11-10",
+   "label": "Uploaded",
+   "direct": false,
+   "dir": false,
+   "region": "",
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "id": "AUTO-ea07b3da2f97fd1cb227"
+  },
+  {
    "title": "Aadhaar Verification",
    "url": "https://police.nagaland.gov.in/aadhaar-verification/",
    "source": "https://police.nagaland.gov.in/",
@@ -17226,6 +17252,21 @@
    "first": "2026-12-26",
    "last": "2026-12-26",
    "id": "AUTO-d7ac630fe065f96a5cbb"
+  },
+  {
+   "title": "1 Cr People Update Mobile Numbers Using Aadhaar App; 56.5 Lakh Avail Free Email Update Service",
+   "url": "https://uidai.gov.in/en/press-releases",
+   "source": "https://uidai.gov.in/en/press-releases",
+   "category": "Press release",
+   "authority": "UIDAI",
+   "date": "2026-12-17",
+   "label": "Uploaded",
+   "direct": false,
+   "dir": false,
+   "region": "",
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "id": "AUTO-d4e3ef3ad7c47cfd9939"
   },
   {
    "title": "Aadhaar (Enrolment and Update) Third Amendment Regulations, 2025. | English",
@@ -17273,6 +17314,21 @@
    "id": "AUTO-bf5baf4e3062d7a8e853"
   },
   {
+   "title": "UIDAI onboards 300 Offline Verification Seeking Entities (OVSEs), Expanding the Aadhaar Offline Verification Ecosystem",
+   "url": "https://uidai.gov.in/en/press-releases",
+   "source": "https://uidai.gov.in/en/press-releases",
+   "category": "Press release",
+   "authority": "UIDAI",
+   "date": "2026-11-10",
+   "label": "Uploaded",
+   "direct": false,
+   "dir": false,
+   "region": "",
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "id": "AUTO-bd36bb762bf013115f23"
+  },
+  {
    "title": "Onboarding with UIDAI",
    "url": "https://swik.meity.gov.in/public/assets/Files/Onboarding-with-UIDAI.pdf",
    "source": "https://swik.meity.gov.in/",
@@ -17301,6 +17357,21 @@
    "first": "2026-12-26",
    "last": "2026-12-26",
    "id": "AUTO-acaad0563822cb51f0f8"
+  },
+  {
+   "title": "UIDAI Invites Startups, Enterprises & Innovators to Develop Scalable, People-Centric Solutions using Aadhaar Verifiable Credentials",
+   "url": "https://uidai.gov.in/en/press-releases",
+   "source": "https://uidai.gov.in/en/press-releases",
+   "category": "Press release",
+   "authority": "UIDAI",
+   "date": "2026-12-09",
+   "label": "Uploaded",
+   "direct": false,
+   "dir": false,
+   "region": "",
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "id": "AUTO-a8f82762364c46912a24"
   },
   {
    "title": "Griha Aadhar Scheme",
@@ -17363,6 +17434,36 @@
    "id": "AUTO-9f5576f86ddca09e5978"
   },
   {
+   "title": "Aadhaar Enrolment",
+   "url": "https://gad.assam.gov.in/information-and-services/aadhaar-enrolment",
+   "source": "https://gad.assam.gov.in/",
+   "category": "Public notice",
+   "authority": "gad.assam.gov.in",
+   "date": "",
+   "label": "Published",
+   "direct": true,
+   "dir": false,
+   "region": "",
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "id": "AUTO-847a4c94a72cfddae108"
+  },
+  {
+   "title": "14-09-2026 | PDF | 260.13 KB",
+   "url": "https://uidai.gov.in/en/press-releases",
+   "source": "https://uidai.gov.in/en/press-releases",
+   "category": "Press release",
+   "authority": "UIDAI",
+   "date": "2026-08-21",
+   "label": "Uploaded",
+   "direct": false,
+   "dir": false,
+   "region": "",
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "id": "AUTO-81344c2b29af9bd9ca2c"
+  },
+  {
    "title": "Aadhaar (Payment of Fees for Performance of Authentication) Amendment Regulations, 2025 | English",
    "url": "https://uidai.gov.in/en/gazetted-notifications",
    "source": "https://uidai.gov.in/en/gazetted-notifications",
@@ -17393,6 +17494,21 @@
    "id": "AUTO-72ce26fec2cd62ea5f83"
   },
   {
+   "title": "UIDAI Special Drive Completes over 2 Cr Mandatory Biometric Updates (MBU) in Aadhaar for School Children, Covering around 1.6 Lakh Schools Across the Country",
+   "url": "https://uidai.gov.in/en/press-releases",
+   "source": "https://uidai.gov.in/en/press-releases",
+   "category": "Press release",
+   "authority": "UIDAI",
+   "date": "2026-08-19",
+   "label": "Uploaded",
+   "direct": false,
+   "dir": false,
+   "region": "",
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "id": "AUTO-719eb3662cc9b79519b2"
+  },
+  {
    "title": "Aadhaar Card for NRI/OCI/PIOs ?",
    "url": "https://www.hciabuja.gov.in/page/aadhaar-card-for-nriocipios/",
    "source": "https://www.hciabuja.gov.in/",
@@ -17406,6 +17522,36 @@
    "first": "2026-12-26",
    "last": "2026-12-26",
    "id": "AUTO-6a4fbe2c9f9ba559d3f6"
+  },
+  {
+   "title": "UIDAI unveils five new initiatives at Aadhaar Samvaad Kolkata to further advance trusted digital identity and good governance",
+   "url": "https://uidai.gov.in/en/press-releases",
+   "source": "https://uidai.gov.in/en/press-releases",
+   "category": "Press release",
+   "authority": "UIDAI",
+   "date": "2026-10-01",
+   "label": "Uploaded",
+   "direct": false,
+   "dir": false,
+   "region": "",
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "id": "AUTO-61b6ad5f130ea1ccb12d"
+  },
+  {
+   "title": "UIDAI Launches Aadhaar Face Authentication SDK and Sandbox at Global Fintech Fest 2026",
+   "url": "https://uidai.gov.in/en/press-releases",
+   "source": "https://uidai.gov.in/en/press-releases",
+   "category": "Press release",
+   "authority": "UIDAI",
+   "date": "2026-09-14",
+   "label": "Uploaded",
+   "direct": false,
+   "dir": false,
+   "region": "",
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "id": "AUTO-5a78e70b83d7a0634273"
   },
   {
    "title": "Authentication and verification of Aadhar - reg",
@@ -17498,6 +17644,21 @@
    "id": "AUTO-28bf60c9e556c1ed8ab2"
   },
   {
+   "title": "बाल आधार",
+   "url": "https://icds.gov.in/mr/baal-aadhaar",
+   "source": "https://icds.gov.in/",
+   "category": "Public notice",
+   "authority": "icds.gov.in",
+   "date": "",
+   "label": "Published",
+   "direct": true,
+   "dir": false,
+   "region": "",
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "id": "AUTO-24e05edf4c8b6be16ad9"
+  },
+  {
    "title": "Aadhaar Dashboard",
    "url": "https://www.uidai.gov.in/hi/aadhaar-dashboard",
    "source": "https://www.uidai.gov.in/hi",
@@ -17573,6 +17734,21 @@
    "id": "AUTO-0c9ad07a12e96d83c7f8"
   },
   {
+   "title": "UIDAI Deactivates Over 3 Crore Aadhaar Numbers of Deceased Individuals",
+   "url": "https://uidai.gov.in/en/press-releases",
+   "source": "https://uidai.gov.in/en/press-releases",
+   "category": "Press release",
+   "authority": "UIDAI",
+   "date": "2026-12-21",
+   "label": "Uploaded",
+   "direct": false,
+   "dir": false,
+   "region": "",
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "id": "AUTO-0abda7c51e7be41e1795"
+  },
+  {
    "title": "List of Beneficiaries whose Aadhar is not seeded with their Bank Account.",
    "url": "https://labour.and.nic.in/webPages/pdf/Aadhar_inactive2022.pdf",
    "source": "https://labour.and.nic.in/",
@@ -17587,5 +17763,6 @@
    "last": "2026-12-26",
    "id": "AUTO-0493f4ea76853517cb0a"
   }
- ]
+ ],
+ "directoryFinished": "2026-12-26T03:08:02+05:30"
 }
