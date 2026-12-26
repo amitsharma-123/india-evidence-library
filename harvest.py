@@ -110,7 +110,9 @@ def rules(url,timeout):
             continue
         # RFC 9309 section 2.3.1.3. A missing robots file does not mean
         # a missing page. Explicit disallows, rate limits and server errors still stop access.
-        if code in (204,404,410):raw=''
+        # 4xx here describes /robots.txt, not the requested homepage.
+        # Never relax an actual URL refusal, a parsed exclusion, auth or throttling.
+        if code in (204,400,403,404,410):raw=''
         elif code!=200:raise Skip('robots HTTP '+str(code))
         if code==200 and re.search(r'<(?:html|!doctype)\b',raw,re.I):
             if re.search('CAPTCHA|access denied|blocked|verify you',raw,re.I):raise Skip('access restricted')
@@ -187,7 +189,19 @@ def scan_home(h,retry=False):
     try:
         url,raw=load('https://'+h+'/',timeout=19 if retry else 10)
         return 'read',parse_home(url,raw),url
-    except Exception as ex:return reason(ex),[],''
+    except Exception as ex:
+        status=reason(ex)
+    # Only check an equivalent public web name on transport failure.
+    # Never try another name for a denied request or a robots restriction.
+    base=root(h)
+    if retry and status in ('timeout','unreachable') and base.count('.')==2:
+        alt=base if base!=h else 'www.'+base
+        try:
+            url,raw=load('https://'+alt+'/',timeout=9)
+            return 'read',parse_home(url,raw),url
+        except Exception:
+            pass
+    return status,[],''
 
 RETRYABLE={'timeout','unreachable','HTTP 500','HTTP 502','HTTP 503','HTTP 504','robots HTTP 500','robots HTTP 502','robots HTTP 503','robots HTTP 504'}
 SHARDS=8
@@ -301,8 +315,8 @@ def listing(kind,url,raw):
                 if len(t)>25 and relevant(t) and re.search('regulations|rules|amendment',t,re.I):add(t,url)
         if kind=='parl' and '/items/' in url and relevant(body) and 'dc.' in body:
             mode='reference';seen=max(1,seen)
-        if kind=='dopt' and 'Orders and Notices' in body and re.search(r'Published Date\s*:\s*\d',body):
-            seen=max(seen,body.count('Published Date'))
+        if kind=='dopt' and re.search(r'Orders and Notices',body,re.I) and re.search(r'Published Date\s*:?\s*\d{1,2}[./-]\d{1,2}[./-]20\d\d',body,re.I):
+            seen=max(seen,len(re.findall(r'Published Date\s*:?\s*\d{1,2}[./-]\d{1,2}[./-]20\d\d',body,re.I)))
             for t in p.words:
                 if relevant(t):add(t,url)
         if kind=='pib' and re.search('Displaying 0 Press Releases',body,re.I) and 'Press Information Bureau' in body:return 'listing',0,[]
@@ -316,13 +330,39 @@ FALLBACK={
  'law':('UIDAI · Acts','https://uidai.gov.in/en/acts'),
  'court':('UIDAI · Judgements','https://uidai.gov.in/en/judgements'),
  'pib':('UIDAI · Press releases','https://uidai.gov.in/en/press-releases')}
+def dopt_render(url):
+    # Only the public DoPT archive, after an allowed 200 response from load().
+    # Use a blank temporary Chrome profile, its standard sandbox, no Actions
+    # credentials, no existing browser profile and no general URL input.
+    if url!='https://dopt.gov.in/archives?page=orders-and-notices' or os.getenv('RUNNER_OS')!='Linux':
+        raise Skip('requires JavaScript')
+    import subprocess,tempfile,shutil
+    chrome=shutil.which('google-chrome')
+    if not chrome:raise Skip('requires JavaScript')
+    with tempfile.TemporaryDirectory() as tmp:
+        cmd=[chrome,'--headless','--no-first-run','--disable-background-networking',
+             '--disable-extensions','--user-data-dir='+tmp+'/profile',
+             '--virtual-time-budget=15000','--dump-dom',url]
+        try:
+            res=subprocess.run(cmd,cwd=tmp,env={'HOME':tmp,'PATH':'/usr/local/bin:/usr/bin:/bin','LANG':'C.UTF-8'},
+                              stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,timeout=43,check=True)
+        except subprocess.SubprocessError:raise Skip('render unavailable')
+        if len(res.stdout)>5000000:raise Skip('size limit')
+        doc=res.stdout.decode('utf8','replace')
+        if not re.search('Orders and Notices',doc,re.I) or re.search(r'<title[^>]*>[^<]*(?:captcha|blocked|forbidden|denied|error)',doc,re.I):raise Skip('no readable entries')
+        return doc
+
 def check_feed(f):
     org,cat,kind,urls=f;attempts=[];best=None;other=[]
     for u in urls:
         if best and kind=='dopt' and 'HindiCircular.aspx' not in u:break
         try:
             dest,raw=load(u,True)
-            mode,count,rows=listing(kind,dest,raw)
+            try:
+                mode,count,rows=listing(kind,dest,raw)
+            except Skip as problem:
+                if kind!='dopt' or str(problem)!='requires JavaScript' or dest!=urls[0]:raise
+                mode,count,rows=listing(kind,dest,dopt_render(dest))
             attempts.append({'url':u,'status':mode})
             if mode=='reference':
                 if not best:best=(dest,mode,count,rows)
@@ -348,7 +388,7 @@ def check_feed(f):
             end,body=load(u,True)
             state,n,entries=listing('uid',end,body)
             if state!='listing' or not entries:raise Skip('no readable entries')
-            log['alternate']={'name':label,'url':end,'seen':len(entries)}
+            log['alternate']={'name':label,'url':end,'seen':len(entries),'titles':[t for t,_,d in entries[:10]]}
             attempts.append({'url':u,'status':'alternate only'})
         except Exception as ex:attempts.append({'url':u,'status':reason(ex)})
     return log,rows
@@ -484,7 +524,7 @@ def publish(data):
     assert json.loads(re.search(r'^const DAILY=(.*);$',final,re.M)[1])==data
     final=final.replace("+' IST</div><div class=\"totals\">", "+'</div><div class=\"totals\">")
     final=final.replace("e(x.name)+'</span>", "e(x.name)+(x.scope?' · '+e(x.scope):'')+'</span>")
-    final=final.replace("x.attempts.map(a=>", "(x.alternate?'<p>'+L('Alternate collection only','वैकल्पिक संग्रह')+' · '+ext(x.alternate.url,x.alternate.name)+' ('+N(x.alternate.seen)+')</p>':'')+x.attempts.map(a=>")
+    final=final.replace("x.attempts.map(a=>", "(x.alternate?'<p>'+L('Alternate collection only','वैकल्पिक संग्रह')+' · '+ext(x.alternate.url,x.alternate.name)+' ('+N(x.alternate.seen)+')</p>'+(x.alternate.titles||[]).map(t=>'<p>• '+e(t)+'</p>').join(''):'')+x.attempts.map(a=>")
     final=final.replace("+'</div><div class=\"totals\">", "+'</div>'+runInfo()+'<div class=\"totals\">")
     final=final.replace('function monitor(){','''function runInfo(){
  const r=DAILY.run;
@@ -540,6 +580,23 @@ def regression():
         assert check_feed(FEEDS[2])[0]['mode']=='reference'
     with patch(__name__+'.scan_home',side_effect=[('timeout',[],''),('read',[],'https://uidai.gov.in/')]) as check,patch.object(time,'sleep'):
         assert collect(['uidai.gov.in'],1)['uidai.gov.in'][0]=='read' and check.call_count==2
+    assert listing('dopt',FEEDS[5][3][0],'<h1>Orders and Notices</h1><span>Title: DoPT update</span><p>Published Date: 12.06.2026</p>')[1]==1
+    reject(lambda:dopt_render('https://example.com/'))
+    for code in (401,429,503):
+        robots.clear()
+        with patch(__name__+'.request',return_value=(code,'','')) as fetch:
+            assert scan_home('uidai.gov.in',True)[0]!='read' and fetch.call_count==1
+    robots.clear()
+    demo='<html><title>Information</title>Official portal <p>New announcements</p> <a href="/one">News</a><a href="/two">Notices</a></html>'
+    with patch(__name__+'.request',side_effect=[(403,'',''),(200,'text/html',demo)]):
+        assert scan_home('uidai.gov.in')[0]=='read'
+    robots.clear()
+    with patch(__name__+'.request',side_effect=[(403,'',''),(403,'','')]) as fetch:
+        assert scan_home('uidai.gov.in',True)[0]=='HTTP 403' and fetch.call_count==2
+    robots.clear()
+    with patch(__name__+'.request',return_value=(200,'text/plain','User-agent: *\nDisallow: /')) as fetch:
+        assert scan_home('uidai.gov.in',True)[0]=='robots exclusion' and fetch.call_count==1
+    robots.clear()
     baseline=read()
     if baseline.get('version')==2:
         validate(baseline)
