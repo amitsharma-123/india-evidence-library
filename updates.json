@@ -2,8 +2,8 @@
  "parser": 4,
  "version": 2,
  "edition": "2026-12-26",
- "started": "2026-12-26T10:11:29+05:30",
- "finished": "2026-12-26T10:19:55+05:30",
+ "started": "2026-12-26T13:08:06+05:30",
+ "finished": "2026-12-26T13:17:00+05:30",
  "sites": {
   "1stbnirb.haryanapolice.gov.in": [
    "timeout",
@@ -201,7 +201,7 @@
    ""
   ],
   "advocategeneral.hp.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -226,7 +226,7 @@
    ""
   ],
   "aepos.ap.gov.in": [
-   "access restricted",
+   "unreachable",
    0,
    ""
   ],
@@ -551,7 +551,7 @@
    "2026-12-26"
   ],
   "aikosha.indiaai.gov.in": [
-   "no readable links",
+   "robots redirect outside scope",
    0,
    ""
   ],
@@ -941,9 +941,9 @@
    ""
   ],
   "apnakhata.rajasthan.gov.in": [
-   "timeout",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "aponbangla.wb.gov.in": [
    "timeout",
@@ -986,7 +986,7 @@
    "2026-12-26"
   ],
   "apsacs.ap.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -1026,7 +1026,7 @@
    ""
   ],
   "apsmfc.ap.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -1066,7 +1066,7 @@
    ""
   ],
   "aptwgurukulam.ap.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -1081,7 +1081,7 @@
    "2026-12-26"
   ],
   "apwrims.ap.gov.in": [
-   "no readable links",
+   "unreachable",
    0,
    ""
   ],
@@ -1821,7 +1821,7 @@
    ""
   ],
   "bharat.steel.gov.in": [
-   "read",
+   "timeout",
    0,
    "2026-12-26"
   ],
@@ -1971,7 +1971,7 @@
    "2026-12-26"
   ],
   "bis.gov.in": [
-   "timeout",
+   "read",
    0,
    "2026-12-26"
   ],
@@ -2701,9 +2701,9 @@
    ""
   ],
   "cgswc.cg.gov.in": [
-   "unreachable",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "cgtrti.gov.in": [
    "timeout",
@@ -2941,7 +2941,7 @@
    ""
   ],
   "citizenportal.hppolice.gov.in": [
-   "unreachable",
+   "timeout",
    0,
    ""
   ],
@@ -3311,7 +3311,7 @@
    "2026-12-26"
   ],
   "coop.hp.gov.in": [
-   "no readable links",
+   "unreachable",
    0,
    ""
   ],
@@ -3331,7 +3331,7 @@
    "2026-12-26"
   ],
   "cooperation.ap.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -3561,7 +3561,7 @@
    ""
   ],
   "credit.nagaland.gov.in": [
-   "read",
+   "timeout",
    0,
    "2026-12-26"
   ],
@@ -3581,9 +3581,9 @@
    ""
   ],
   "crs.gov.in": [
-   "robots redirect outside scope",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "csbc.bihar.gov.in": [
    "read",
@@ -3911,7 +3911,7 @@
    ""
   ],
   "dc.kerala.gov.in": [
-   "unreachable",
+   "read",
    0,
    "2026-12-26"
   ],
@@ -4021,7 +4021,7 @@
    "2026-12-26"
   ],
   "ddtg.hp.gov.in": [
-   "unreachable",
+   "timeout",
    0,
    ""
   ],
@@ -4091,7 +4091,7 @@
    ""
   ],
   "dept.ap.gov.in": [
-   "HTTP 403",
+   "unreachable",
    0,
    ""
   ],
@@ -4681,7 +4681,7 @@
    ""
   ],
   "drdahamirpur.hp.gov.in": [
-   "unreachable",
+   "timeout",
    0,
    ""
   ],
@@ -4961,7 +4961,7 @@
    "2026-12-26"
   ],
   "eci.gov.in": [
-   "access restricted",
+   "timeout",
    0,
    ""
   ],
@@ -5041,7 +5041,7 @@
    ""
   ],
   "edistrict.hp.gov.in": [
-   "robots redirect outside scope",
+   "timeout",
    0,
    ""
   ],
@@ -5071,7 +5071,7 @@
    ""
   ],
   "education.hp.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -5101,7 +5101,7 @@
    ""
   ],
   "eemis.hp.gov.in": [
-   "unreachable",
+   "timeout",
    0,
    ""
   ],
@@ -5471,12 +5471,12 @@
    ""
   ],
   "epos.bihar.gov.in": [
-   "access restricted",
+   "timeout",
    0,
    ""
   ],
   "epos.haryanafood.gov.in": [
-   "timeout",
+   "access restricted",
    0,
    ""
   ],
@@ -5656,7 +5656,7 @@
    "2026-12-26"
   ],
   "eudyan.hp.gov.in": [
-   "unreachable",
+   "timeout",
    0,
    ""
   ],
@@ -6001,7 +6001,7 @@
    "2026-12-26"
   ],
   "fisheries.goa.gov.in": [
-   "read",
+   "timeout",
    0,
    "2026-12-26"
   ],
@@ -6056,7 +6056,7 @@
    ""
   ],
   "food.hp.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -6631,7 +6631,7 @@
    "2026-12-26"
   ],
   "groundwater.kerala.gov.in": [
-   "unreachable",
+   "read",
    0,
    "2026-12-26"
   ],
@@ -7051,7 +7051,7 @@
    ""
   ],
   "hgvms.hp.gov.in": [
-   "unreachable",
+   "timeout",
    0,
    ""
   ],
@@ -7116,12 +7116,12 @@
    "2026-12-26"
   ],
   "himcoste.hp.gov.in": [
-   "unreachable",
+   "timeout",
    0,
    ""
   ],
   "himkosh.hp.nic.in": [
-   "no readable links",
+   "timeout",
    0,
    ""
   ],
@@ -7311,7 +7311,7 @@
    ""
   ],
   "hpappp.hp.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -7326,12 +7326,12 @@
    ""
   ],
   "hpcpcr.hp.gov.in": [
-   "unreachable",
+   "timeout",
    0,
    ""
   ],
   "hpdams.hp.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -7761,9 +7761,9 @@
    "2026-12-26"
   ],
   "indiaai.gov.in": [
-   "HTTP 403",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "indiabiennale.culture.gov.in": [
    "read",
@@ -7986,7 +7986,7 @@
    "2026-12-26"
   ],
   "iph.hp.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -8756,7 +8756,7 @@
    "2026-12-26"
   ],
   "kfdc.kerala.gov.in": [
-   "timeout",
+   "read",
    0,
    "2026-12-26"
   ],
@@ -9396,7 +9396,7 @@
    ""
   ],
   "mahammb.maharashtra.gov.in": [
-   "no readable links",
+   "timeout",
    0,
    ""
   ],
@@ -10796,7 +10796,7 @@
    ""
   ],
   "nre.nagaland.gov.in": [
-   "read",
+   "timeout",
    0,
    "2026-12-26"
   ],
@@ -11046,7 +11046,7 @@
    ""
   ],
   "onlineap.meeseva.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -11191,7 +11191,7 @@
    ""
   ],
   "patentcentre.kerala.gov.in": [
-   "unreachable",
+   "TLS unavailable",
    0,
    ""
   ],
@@ -11381,7 +11381,7 @@
    "2026-12-26"
   ],
   "phed.nagaland.gov.in": [
-   "read",
+   "timeout",
    0,
    "2026-12-26"
   ],
@@ -11401,7 +11401,7 @@
    ""
   ],
   "planning.hp.gov.in": [
-   "unreachable",
+   "timeout",
    0,
    ""
   ],
@@ -12166,7 +12166,7 @@
    ""
   ],
   "rgstc.maharashtra.gov.in": [
-   "read",
+   "TLS unavailable",
    0,
    "2026-12-26"
   ],
@@ -12256,7 +12256,7 @@
    ""
   ],
   "rohtangpermits.hp.gov.in": [
-   "unreachable",
+   "timeout",
    0,
    ""
   ],
@@ -12446,7 +12446,7 @@
    "2026-12-26"
   ],
   "sahakarayukta.maharashtra.gov.in": [
-   "read",
+   "TLS unavailable",
    0,
    "2026-12-26"
   ],
@@ -12471,7 +12471,7 @@
    "2026-12-26"
   ],
   "sainikwelfare.kerala.gov.in": [
-   "timeout",
+   "read",
    0,
    "2026-12-26"
   ],
@@ -13036,7 +13036,7 @@
    ""
   ],
   "slprb.ap.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -13061,7 +13061,7 @@
    ""
   ],
   "smartpds.wb.gov.in": [
-   "access restricted",
+   "TLS unavailable",
    0,
    "2026-12-26"
   ],
@@ -14166,7 +14166,7 @@
    ""
   ],
   "vety.nagaland.gov.in": [
-   "read",
+   "timeout",
    0,
    "2026-12-26"
   ],
@@ -14351,7 +14351,7 @@
    ""
   ],
   "wbhdcl.gov.in": [
-   "unreachable",
+   "robots exclusion",
    0,
    ""
   ],
@@ -14611,7 +14611,7 @@
    ""
   ],
   "www.apexports.ap.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -14621,7 +14621,7 @@
    ""
   ],
   "www.aphrdi.ap.gov.in": [
-   "timeout",
+   "unreachable",
    0,
    ""
   ],
@@ -15126,7 +15126,7 @@
    ""
   ],
   "www.envt.kerala.gov.in": [
-   "timeout",
+   "read",
    0,
    "2026-12-26"
   ],
@@ -15161,7 +15161,7 @@
    ""
   ],
   "www.eoibeijing.gov.in": [
-   "read",
+   "timeout",
    0,
    "2026-12-26"
   ],
@@ -15266,7 +15266,7 @@
    "2026-12-26"
   ],
   "www.gcelt.gov.in": [
-   "read",
+   "timeout",
    0,
    "2026-12-26"
   ],
@@ -15451,7 +15451,7 @@
    "2026-12-26"
   ],
   "www.indembbishkek.gov.in": [
-   "timeout",
+   "read",
    0,
    "2026-12-26"
   ],
@@ -15496,9 +15496,9 @@
    "2026-12-26"
   ],
   "www.ipgmer.gov.in": [
-   "robots exclusion",
+   "read",
    0,
-   ""
+   "2026-12-26"
   ],
   "www.isea.gov.in": [
    "timeout",
@@ -16281,7 +16281,7 @@
    ""
   ],
   "zsi.gov.in": [
-   "timeout",
+   "read",
    0,
    "2026-12-26"
   ],
@@ -16292,14 +16292,14 @@
   ]
  },
  "stats": {
-  "timeout": 1277,
-  "read": 935,
-  "unreachable": 343,
-  "access restricted": 37,
-  "TLS unavailable": 260,
-  "no readable links": 101,
-  "HTTP 403": 217,
-  "robots redirect outside scope": 32,
+  "timeout": 1278,
+  "read": 938,
+  "unreachable": 346,
+  "access restricted": 34,
+  "TLS unavailable": 264,
+  "no readable links": 96,
+  "HTTP 403": 215,
+  "robots redirect outside scope": 31,
   "size limit": 3,
   "robots exclusion": 14,
   "robots HTTP 401": 2,
@@ -16320,7 +16320,6 @@
     "Delhi Police · Gazette",
     "Parliament of India · Parliament",
     "TRAI · Technology",
-    "DoPT · Government notices",
     "UIDAI · Official Memorandum",
     "UIDAI · Circular",
     "UIDAI · Gazette",
@@ -16331,10 +16330,11 @@
    "failed": [
     "PIB · Press release",
     "India Code · Act",
+    "DoPT · Government notices",
     "Supreme Court of India · Courts"
    ],
    "visited": 3257,
-   "read": 935,
+   "read": 938,
    "found": 15,
    "added": 79
   }
@@ -16466,16 +16466,28 @@
   {
    "name": "DoPT · Government notices",
    "url": "https://dopt.gov.in/archives?page=orders-and-notices",
-   "mode": "listing",
-   "seen": 3,
+   "mode": "unavailable",
+   "seen": 0,
    "matches": 0,
    "attempts": [
     {
      "url": "https://dopt.gov.in/archives?page=orders-and-notices",
-     "status": "listing"
+     "status": "no readable entries"
+    },
+    {
+     "url": "https://doptcirculars.nic.in/HindiCircular.aspx?Circular=O",
+     "status": "unreachable"
+    },
+    {
+     "url": "https://doptcirculars.nic.in/HindiCircular.aspx?Circular=N",
+     "status": "unreachable"
+    },
+    {
+     "url": "https://documents.doptcirculars.nic.in/D2/D02est/Punctualityinstructionsdated15062024Yt59z.pdf",
+     "status": "timeout"
     }
    ],
-   "error": "",
+   "error": "timeout",
    "ok": "2026-12-26"
   },
   {
@@ -17837,16 +17849,21 @@
    "id": "AUTO-0493f4ea76853517cb0a"
   }
  ],
- "directoryFinished": "2026-12-26T10:19:55+05:30",
+ "directoryFinished": "2026-12-26T13:17:00+05:30",
  "run": {
-  "event": "push",
-  "id": "51898112590",
+  "event": "schedule",
+  "id": "51916549946",
   "scope": "merge",
-  "cron": ""
+  "cron": "30 1 * * *"
  },
  "comparison": {
-  "previous": "2026-12-26T10:07:29+05:30",
-  "recovered": 121,
-  "newlyUnavailable": 6
+  "previous": "2026-12-26T10:19:55+05:30",
+  "recovered": 13,
+  "newlyUnavailable": 10
+ },
+ "scheduled": {
+  "id": "51916549946",
+  "date": "2026-12-26",
+  "cron": "30 1 * * *"
  }
 }
