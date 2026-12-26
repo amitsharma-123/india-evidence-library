@@ -1,24 +1,96 @@
 name: Aadhaar Library daily update
 on:
   schedule:
+    # UTC. Primary 07:00 IST. Recovery checks at 07:47 and 10:47 IST.
     - cron: '30 1 * * *'
+    - cron: '17 2,5 * * *'
   workflow_dispatch:
     inputs:
       mode:
         description: Update scope
         type: choice
-        options: [full, publications, rebuild]
+        options: [full, publications, retry, rebuild]
         default: full
   push:
     branches: [main]
     paths: [index.html, harvest.py, update.mjs, .github/workflows/publish.yml]
+
 concurrency:
   group: evidence-pages
   cancel-in-progress: false
 permissions: {}
+
 jobs:
-  update:
+  plan:
     if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      mode: ${{ steps.plan.outputs.mode }}
+      sha: ${{ steps.plan.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+      - run: python3 harvest.py --test
+      - id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MODE: ${{ inputs.mode }}
+          TRIGGER: ${{ github.event.schedule }}
+        run: |
+          set -euo pipefail
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          mode=${MODE:-full}
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
+            today=$(TZ=Asia/Kolkata date +%F)
+            prior=$(jq -r --arg day "$today" 'select(.scheduled.date==$day) | .scheduled.id // empty' updates.json)
+            if [[ "$prior" =~ ^[0-9]+$ ]]; then
+              # A data commit alone is insufficient. Verify that Pages deployed it.
+              result=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$prior" --jq '[.event,.conclusion,.path] | join(":")' || true)
+              if [[ "$result" == "schedule:success:.github/workflows/publish.yml" ]]; then
+                mode=skip
+                echo "Scheduled run $prior already published for $today IST." >> "$GITHUB_STEP_SUMMARY"
+              fi
+            fi
+          fi
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+          echo "Event $GITHUB_EVENT_NAME $TRIGGER — $mode — $(TZ=Asia/Kolkata date -Is)" >> "$GITHUB_STEP_SUMMARY"
+  directory:
+    needs: plan
+    if: needs.plan.outputs.mode == 'full'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ needs.plan.outputs.sha }}
+          persist-credentials: false
+      - run: python3 -u harvest.py --shard ${{ matrix.shard }}
+      - uses: actions/upload-artifact@v7
+        with:
+          name: readings-${{ matrix.shard }}
+          path: part-${{ matrix.shard }}.json
+          if-no-files-found: error
+          retention-days: 1
+          overwrite: true
+  update:
+    needs: [plan, directory]
+    if: >-
+      ${{ !cancelled() && needs.plan.result == 'success' &&
+      needs.plan.outputs.mode != 'skip' &&
+      (needs.directory.result == 'success' ||
+      (needs.directory.result == 'skipped' && needs.plan.outputs.mode != 'full')) }}
     runs-on: ubuntu-latest
     timeout-minutes: 65
     permissions:
@@ -26,34 +98,40 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: main
+          ref: ${{ needs.plan.outputs.sha }}
           persist-credentials: false
       - uses: actions/setup-node@v6
         with:
           node-version: '24'
           package-manager-cache: false
-      - name: Test source parsing and privacy filters
-        run: python3 harvest.py --test
-      - name: Refresh public listings and build site
+      - uses: actions/download-artifact@v8
+        if: needs.plan.outputs.mode == 'full'
+        with:
+          pattern: readings-*
+          merge-multiple: true
+          path: parts
+      - name: Check source lists and assemble validated catalogue
         env:
-          MODE: ${{ inputs.mode }}
+          MODE: ${{ needs.plan.outputs.mode }}
+          SCHEDULE_CRON: ${{ github.event.schedule }}
         run: |
-          set -eu
-          case "$GITHUB_EVENT_NAME/$MODE" in
-            push/*|workflow_dispatch/rebuild) python3 -u harvest.py --build ;;
-            workflow_dispatch/publications) python3 -u harvest.py --feeds ;;
-            *) python3 -u harvest.py ;;
+          set -euo pipefail
+          case "$MODE" in
+            full) python3 -u harvest.py --merge ;;
+            publications) python3 -u harvest.py --feeds ;;
+            retry) python3 -u harvest.py --retry ;;
+            rebuild) python3 -u harvest.py --build ;;
+            *) exit 1 ;;
           esac
-      - name: Validate generated site
-        run: |
+          python3 harvest.py --test
           node --check update.mjs
-          if grep -q 'AADHAAR_LIBRARY_TEST' update.mjs; then node update.mjs --test; fi
           node -e 'const fs=require("node:fs"); const h=fs.readFileSync("public/index.html","utf8"); new Function(h.split("<script>")[1].split("</script>")[0]);'
+          jq -r '.history[0] | "Read \(.read)/\(.visited) homepages, \(.found) with matches. Source lists unavailable: \(.failed|join(", "))."' updates.json >> "$GITHUB_STEP_SUMMARY"
       - name: Save public catalogue and coverage
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          set -eu
+          set -euo pipefail
           git add -- updates.json
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
@@ -67,6 +145,7 @@ jobs:
           path: public
   deploy:
     needs: update
+    if: ${{ !cancelled() && needs.update.result == 'success' }}
     permissions:
       pages: write
       id-token: write
@@ -79,4 +158,3 @@ jobs:
       - name: Publish Aadhaar Library
         id: deployment
         uses: actions/deploy-pages@v5
-
