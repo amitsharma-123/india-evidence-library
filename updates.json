@@ -1,9 +1,9 @@
 {
- "parser": 3,
+ "parser": 4,
  "version": 2,
  "edition": "2026-12-26",
  "started": "2026-12-26T02:49:09+05:30",
- "finished": "2026-12-26T03:08:02+05:30",
+ "finished": "2026-12-26T09:58:43+05:30",
  "sites": {
   "1stbnirb.haryanapolice.gov.in": [
    "timeout",
@@ -16337,7 +16337,7 @@
    "visited": 3257,
    "read": 911,
    "found": 16,
-   "added": 76
+   "added": 78
   }
  ],
  "health": [
@@ -16350,18 +16350,27 @@
    "attempts": [
     {
      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1",
-     "status": "HTTP 403"
+     "status": "robots HTTP 403"
     },
     {
      "url": "https://www.pib.gov.in/AllReleasem.aspx?lang=1&reg=1",
-     "status": "HTTP 403"
+     "status": "robots HTTP 403"
     },
     {
      "url": "https://www.pib.gov.in/AllRelease.aspx?lang=1&reg=46",
-     "status": "HTTP 403"
+     "status": "robots HTTP 403"
+    },
+    {
+     "url": "https://uidai.gov.in/en/press-releases",
+     "status": "alternate only"
     }
    ],
-   "error": "HTTP 403",
+   "error": "robots HTTP 403",
+   "alternate": {
+    "name": "UIDAI · Press releases",
+    "url": "https://uidai.gov.in/en/press-releases",
+    "seen": 9
+   },
    "ok": ""
   },
   {
@@ -16389,25 +16398,30 @@
   },
   {
    "name": "India Code · Act",
-   "url": "https://www.indiacode.nic.in/handle/123456789/2160",
+   "url": "https://indiacode.gov.in/server/api/discover/search/objects?query=Aadhaar&size=40",
    "mode": "unavailable",
    "seen": 0,
    "matches": 0,
    "attempts": [
     {
+     "url": "https://indiacode.gov.in/server/api/discover/search/objects?query=Aadhaar&size=40",
+     "status": "robots HTTP 500"
+    },
+    {
      "url": "https://www.indiacode.nic.in/handle/123456789/2160",
-     "status": "robots redirect outside scope"
+     "status": "access restricted"
     },
     {
-     "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/2160",
-     "status": "robots redirect outside scope"
-    },
-    {
-     "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2160/1/engaadhaar.pdf",
-     "status": "robots redirect outside scope"
+     "url": "https://uidai.gov.in/en/acts",
+     "status": "alternate only"
     }
    ],
-   "error": "robots redirect outside scope",
+   "error": "access restricted",
+   "alternate": {
+    "name": "UIDAI · Acts",
+    "url": "https://uidai.gov.in/en/acts",
+    "seen": 5
+   },
    "ok": ""
   },
   {
@@ -16449,22 +16463,18 @@
    "attempts": [
     {
      "url": "https://dopt.gov.in/archives?page=orders-and-notices",
-     "status": "no readable entries"
-    },
-    {
-     "url": "https://dopt.gov.in/documents/orders-and-notices",
-     "status": "no readable entries"
-    },
-    {
-     "url": "https://dopt.gov.in/",
-     "status": "no readable entries"
-    },
-    {
-     "url": "https://doptcirculars.nic.in/CircularSearch.aspx",
      "status": "unreachable"
     },
     {
-     "url": "https://documents.doptcirculars.nic.in/D2/D02est/11013-9-2014-Estt-A-3.pdf",
+     "url": "https://doptcirculars.nic.in/HindiCircular.aspx?Circular=O",
+     "status": "unreachable"
+    },
+    {
+     "url": "https://doptcirculars.nic.in/HindiCircular.aspx?Circular=N",
+     "status": "unreachable"
+    },
+    {
+     "url": "https://documents.doptcirculars.nic.in/D2/D02est/Punctualityinstructionsdated15062024Yt59z.pdf",
      "status": "timeout"
     }
    ],
@@ -16473,17 +16483,34 @@
   },
   {
    "name": "Supreme Court of India · Courts",
-   "url": "https://www.sci.gov.in/",
+   "url": "https://www.sci.gov.in/latest-orders/",
    "mode": "unavailable",
    "seen": 0,
    "matches": 0,
    "attempts": [
     {
+     "url": "https://www.sci.gov.in/latest-orders/",
+     "status": "robots HTTP 403"
+    },
+    {
+     "url": "https://www.sci.gov.in/notices-and-circulars/",
+     "status": "robots HTTP 403"
+    },
+    {
      "url": "https://www.sci.gov.in/",
-     "status": "HTTP 403"
+     "status": "robots HTTP 403"
+    },
+    {
+     "url": "https://uidai.gov.in/en/judgements",
+     "status": "alternate only"
     }
    ],
-   "error": "HTTP 403",
+   "error": "robots HTTP 403",
+   "alternate": {
+    "name": "UIDAI · Judgements",
+    "url": "https://uidai.gov.in/en/judgements",
+    "seen": 10
+   },
    "ok": "2026-12-26"
   },
   {
@@ -16580,7 +16607,7 @@
  "items": [
   {
    "id": "WEB-data.gov.in",
-   "title": "External link that opens in a new window",
+   "title": "Open Government Data Platform India",
    "url": "https://data.gov.in/",
    "category": "Directory",
    "authority": "data.gov.in",
@@ -16595,7 +16622,7 @@
   },
   {
    "id": "WEB-pgportal.gov.in",
-   "title": "External link that opens in a new window",
+   "title": "Centralised Public Grievance Redress and Monitoring System",
    "url": "https://pgportal.gov.in/",
    "category": "Directory",
    "authority": "pgportal.gov.in",
@@ -16610,7 +16637,7 @@
   },
   {
    "id": "WEB-s3waas.gov.in",
-   "title": "External link that opens in a new window",
+   "title": "Secure, Scalable and Sugamya Website as a Service",
    "url": "https://s3waas.gov.in/",
    "category": "Directory",
    "authority": "s3waas.gov.in",
@@ -17509,6 +17536,21 @@
    "id": "AUTO-719eb3662cc9b79519b2"
   },
   {
+   "title": "UIDAI opens an Aadhaar Seva Kendra in Mahisagar, Gujarat",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354342&lang=2&reg=48",
+   "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354342&lang=2&reg=48",
+   "category": "Press release",
+   "authority": "PIB",
+   "date": "2026-12-23",
+   "label": "Published",
+   "direct": true,
+   "dir": false,
+   "region": "",
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "id": "AUTO-70cd3f9ee6427ed50130"
+  },
+  {
    "title": "Aadhaar Card for NRI/OCI/PIOs ?",
    "url": "https://www.hciabuja.gov.in/page/aadhaar-card-for-nriocipios/",
    "source": "https://www.hciabuja.gov.in/",
@@ -17567,6 +17609,21 @@
    "first": "2026-12-26",
    "last": "2026-12-26",
    "id": "AUTO-595908947bfb33302f30"
+  },
+  {
+   "title": "Aadhaar Enabled Biometric Attendance System and punctuality instructions",
+   "url": "https://documents.doptcirculars.nic.in/D2/D02est/Punctualityinstructionsdated15062024Yt59z.pdf",
+   "source": "https://documents.doptcirculars.nic.in/D2/D02est/Punctualityinstructionsdated15062024Yt59z.pdf",
+   "category": "Government notices",
+   "authority": "DoPT",
+   "date": "2024-06-15",
+   "label": "Order dated",
+   "direct": true,
+   "dir": false,
+   "region": "",
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "id": "AUTO-5932829243db935a75e9"
   },
   {
    "title": "About UIDAI",
@@ -17764,5 +17821,11 @@
    "id": "AUTO-0493f4ea76853517cb0a"
   }
  ],
- "directoryFinished": "2026-12-26T03:08:02+05:30"
+ "directoryFinished": "2026-12-26T03:08:02+05:30",
+ "run": {
+  "event": "push",
+  "id": "51896728806",
+  "scope": "feeds",
+  "cron": ""
+ }
 }
